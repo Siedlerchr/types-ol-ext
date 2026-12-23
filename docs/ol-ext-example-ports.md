@@ -235,15 +235,23 @@ page loaded the department and flow data and accepted a curve change.
 The checks used a local TIFF and left the prefilled remote TIFF URLs
 unverified. The example server was stopped after each run.
 
+## Geoportail catalogue and georeferenced tile export ports
+
+Both pages passed the Air Chrome startup recheck. The catalogue loaded
+Géoplateforme capabilities and requested a thematic WMTS overlay. The
+tile export page accepted a local JSON georeference and PNG, then
+generated six PNG tile downloads in the fixture test. The browser check
+intercepted their download links. The server was stopped after each run.
+
 ## Remaining examples
 
-The 14 unmatched paths below were checked against the ol-ext `v4.0.39`
+The 12 unmatched paths below were checked against the ol-ext `v4.0.39`
 tag. Drafts outside `examples/` do not count as ports.
 
 | Area | OpenLayers and ol-ext pages still to port |
 | --- | --- |
 | Layers | `layer/map.layer.geoportail.wfs.html`, `layer/map.layer.gppvtile.html`, `layer/map.layer.maplibre.html`, `layer/map.layer.maplibre copy.html` |
-| Utilities | `misc/geoportail.loader.html`, `misc/map.awesome.gpp.html`, `misc/map.georef2wmts.html` |
+| Utilities | `misc/geoportail.loader.html` |
 | Story maps | `storymap/map.rlt.html`, `storymap/map.rlt2.html`, `storymap/map.rlt3.html` |
 
 The Geoportail WFS, vector tile and loader pages and the RLT2 and RLT3 pages

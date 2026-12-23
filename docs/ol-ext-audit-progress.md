@@ -12,9 +12,9 @@ Updated 2026-12-23. The declaration audit is complete within the documented scop
 ## Example migration
 
 The ol-ext `v4.0.39` tag contains 241 example HTML pages. The working tree
-has 227 matching TypeScript entry points. The
+has 229 matching TypeScript entry points. The
 [migration inventory](ol-ext-example-ports.md#remaining-examples) lists
-the 14 unmatched pages. Of these, 10 use OpenLayers and ol-ext and still
+the 12 unmatched pages. Of these, eight use OpenLayers and ol-ext and still
 need ports. Two standalone MapLibre demos, a bookmarklet and the superseded
 Pirates demo account for the other four.
 
@@ -39,5 +39,19 @@ Pirates demo account for the other four.
 - The GeoTIFF thumbnail example waits on `getView()`, which can stay pending
   when the OpenLayers source enters its error state. The port handles source
   errors and accepts full TIFF responses when the host lacks range support.
+- `misc/map.awesome.gpp.html` requests its catalogue from `wxs.ign.fr` and
+  retries the same randomly chosen candidate when a layer cannot serve the
+  tile. The Géoplateforme catalogue lists zoom-specific matrix sets such as
+  `PM_0_16`. The port checks the current catalogue and tries other compatible
+  candidates at the requested resolution.
+- `misc/map.georef2wmts.html` provides a file input with no change handler
+  and defines a tile export function with no UI trigger. Replacing the
+  image also writes directly to the source's private `_image` property.
+  The port handles file input and drag-and-drop, creates a new GeoImage
+  source, and exposes PNG tile export.
+- The RLT2 and RLT3 scripts parse an absent saved position when their
+  button is clicked before a map location is selected. An early WFS
+  request failure can also leave their loading dialog open because the
+  cleanup runs only after the image-loading loop.
 - The legacy `map.pirate-old.html` references missing PirateMap assets in
   the release. The current Pirates example already has a TypeScript port.
