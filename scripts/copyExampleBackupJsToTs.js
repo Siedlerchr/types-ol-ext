@@ -1,34 +1,24 @@
-const fs = require('fs-extra')
+const fs = require('fs')
 const path = require('path')
-const glob = require('glob')
+const { examplePages } = require('./exampleScripts')
 
-const BASE_DIR = process.cwd()
+const root = path.resolve(__dirname, '..')
 
-const olExtDir = path.resolve(BASE_DIR, 'ol-ext')
-const olExtExamplesDir = path.resolve(olExtDir, 'examples')
-const tsExamplesDir = path.resolve(BASE_DIR, 'examples')
+try {
+  const plans = examplePages(process.argv.slice(2)).map(page => {
+    const backup = path.join(root, 'ol-ext/examples', page.replace(/\.html$/, '.js.bak'))
+    const target = path.join(root, 'examples', page.replace(/\.html$/, '.ts'))
+    fs.accessSync(backup, fs.constants.R_OK)
+    if (fs.existsSync(target)) throw new Error(`TypeScript example already exists at ${target}`)
+    return { backup, target }
+  })
 
-if (!fs.existsSync(olExtDir) || !fs.existsSync(olExtExamplesDir)) {
-  console.log('# ERROR:', '"ol-ext" or "ol-ext/examples" directory does not exist')
-  process.exit(1)
+  plans.forEach(({ backup, target }) => {
+    fs.mkdirSync(path.dirname(target), { recursive: true })
+    fs.copyFileSync(backup, target, fs.constants.COPYFILE_EXCL)
+    console.log(`Created ${target}`)
+  })
+} catch (error) {
+  console.error(error.message)
+  process.exitCode = 1
 }
-
-const tsExamplePaths = glob.sync(path.join(tsExamplesDir, '**/*.ts'))
-
-if (!tsExamplePaths.length) {
-  console.log('# No TypeScript examples. Exiting...')
-  process.exit()
-}
-
-console.log('# ===== COPYING BACKUP JS TO TS =====')
-// eslint-disable-next-line no-restricted-syntax
-for (const tsExamplePath of tsExamplePaths) {
-  const relExampleHtmlPath = path.relative(tsExamplesDir, tsExamplePath)
-    .replace(/\.ts$/, '.html')
-  const exampleHtmlPath = path.resolve(olExtExamplesDir, relExampleHtmlPath)
-  const exampleJsBakPath = exampleHtmlPath.replace(/\.html$/, '.js.bak')
-  console.log(exampleJsBakPath)
-  fs.copyFileSync(exampleJsBakPath, tsExamplePath)
-}
-
-console.log('# Examples ts files has been copied')

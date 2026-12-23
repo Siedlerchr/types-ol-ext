@@ -3,6 +3,9 @@ const os = require('os')
 const path = require('path')
 const { execFileSync, spawn } = require('child_process')
 const glob = require('glob')
+const {
+  scriptTag, scriptSource, isRuntimeScript, isInlineEntry, isExternalEntry,
+} = require('./exampleScripts')
 
 const root = path.resolve(__dirname, '..')
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'ol-ext-examples-'))
@@ -28,16 +31,16 @@ for (const example of examples) {
   const bundleName = path.basename(example, '.ts') + '.js'
   const bundleScript = `<script src="${bundleName}"></script>`
   const usesPaintMap = portSource.includes('/.shared/paint')
-  html = html.replace(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi, (whole, attrs, body) => {
-    const src = attrs.match(/\bsrc\s*=\s*["']([^"']+)["']/i)?.[1]
+  html = html.replace(scriptTag, (whole, attrs, body) => {
+    const src = scriptSource(attrs)
     if (src) {
-      if (src.replace(/^\.\//, '') === bundleName) {
+      if (isExternalEntry(src, relative.slice('examples/'.length))) {
+        if (replaced) return ''
         replaced = true
         return bundleScript
       }
       if (usesPaintMap && (src === './paint.js' || /FileSaver(?:\.min)?\.js/i.test(src))) return ''
-      if (/src=["']\/v2\/polyfill\.min\.js/i.test(attrs)) return ''
-      if (/openlayers\.org\/.*ol\.js|cdn\.jsdelivr\.net\/npm\/ol@[^/]+\/dist\/ol\.js|\.\.\/\.\.\/dist\/ol-ext\.js/i.test(attrs)) return ''
+      if (isRuntimeScript(src)) return ''
       // These ports import the corresponding ol-ext modules in their bundles.
       const bundledExtras = {
         'examples/storymap/geotiff.html': /\/npm\/geotiff$/,
@@ -61,7 +64,7 @@ for (const example of examples) {
       return whole
     }
     if (replaced && /WebFont\.load\(/.test(body) && portSource.includes('/.shared/font-awesome')) return ''
-    if (/ol\.(?:Map|PerspectiveMap|ext)\b|ol\.layer\.Geoportail\.getCapabilities\(|MapIFrameAPI\.ready\(/.test(body)
+    if (isInlineEntry(body)
       || (usesPaintMap && /ol\.(?:source\.OilPainting|filter\.Pointillism)\b/.test(body))) {
       if (replaced) return ''
       replaced = true
@@ -73,7 +76,7 @@ for (const example of examples) {
     console.warn(`Could not identify the main script in ${relative}; skipping`)
     continue
   }
-  html = html.replace(/https:\/\/cdn\.jsdelivr\.net\/npm\/ol@latest\/ol\.css/g, '/ol.css')
+  html = html.replace(/https:\/\/cdn\.jsdelivr\.net\/npm\/ol@latest\/ol\.css|\.\.\/ol\/v[^/]+\/+ol\.css/g, '/ol.css')
   fs.writeFileSync(htmlPath, html)
   available.push(relative)
 }
@@ -83,7 +86,7 @@ execFileSync(path.join(root, 'node_modules/.bin/webpack'), [
 ], { cwd: root, stdio: 'inherit' })
 const port = process.env.PORT || '8765'
 console.log(`Available TypeScript examples (${tag}):`)
-for (const example of available) console.log(`  http://localhost:${port}/${example}`)
+for (const example of available) console.log(`  http://localhost:${port}/${example.split('/').map(encodeURIComponent).join('/')}`)
 console.log('Press Ctrl+C to stop')
 const server = spawn('python3', ['-m', 'http.server', port, '--directory', temp], { stdio: 'inherit' })
 server.on('exit', code => { process.exitCode = code || 0 })

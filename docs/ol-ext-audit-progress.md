@@ -25,6 +25,16 @@ Pirates demo account for the other four.
   failures for that host on the CarHab WFS and statistics WFS ports. The
   standalone `layer/map.maplibre.gl.html` also uses that host for its style
   and imagery.
+- `source/TileWFS` initializes the documented `featureLimit` but compares
+  the cached feature count to `maxFeatures`, the per-request result limit.
+  The declaration keeps both options. The release implementation prevents
+  using them as independent limits.
+- The packaged `layer/Maplibre` module imports `maplibre-gl.js` and an
+  unavailable named element helper, then calls the OpenLayers layer
+  constructor as a function. The declaration now accepts the ordinary
+  OpenLayers source used for attribution in the upstream example. The
+  release still needs the implementation fixes tracked in
+  [upstream PR #1194](https://github.com/Viglino/ol-ext/pull/1194).
 - `layer/map.layer.maplibre copy.html` defines its own layer and calls
   `ol.layer.Layer.call(this, options)`. That constructor call is
   incompatible with the OpenLayers 10 class. The copy exercises a distinct

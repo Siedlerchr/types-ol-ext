@@ -17,6 +17,7 @@ import Storymap from '../@types/ol-ext/control/Storymap'
 import Swipe from '../@types/ol-ext/control/Swipe'
 import Timeline from '../@types/ol-ext/control/Timeline'
 import type Feature from 'ol/Feature'
+import Source from 'ol/source/Source'
 import VectorSource from 'ol/source/Vector'
 import HexBin from '../@types/ol-ext/source/HexBin'
 import IDW from '../@types/ol-ext/source/IDW'
@@ -225,7 +226,10 @@ GeoportailLayer.getCapabilities().then((capabilities, themes) => { void [capabil
 const registeredKey: string | undefined = GeoportailLayer.isRegistered('example')
 void registeredKey
 
-const maplibreLayer = new MaplibreLayer({ style: 'https://example.com/style.json' })
+const maplibreLayer = new MaplibreLayer({
+  style: 'https://example.com/style.json',
+  source: new Source({ attributions: 'IGN' }),
+})
 maplibreLayer.setStyle({ version: 8, sources: {}, layers: [] })
 
 const clusterLayer = new AnimatedClusterLayer({ animationDuration: 0 })

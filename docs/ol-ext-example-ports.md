@@ -250,6 +250,29 @@ the timeline from 1948 to 1954. Manually stopping it cleared the recording
 indicator and produced a video URL for the preview. The check covered the
 local mission images and a short recording. The server was stopped.
 
+## Conversion scripts
+
+The legacy conversion commands take explicit paths relative to `examples/`.
+For example, this prepares a JavaScript backup in the ol-ext checkout and
+copies it into a new TypeScript draft.
+
+```sh
+npm run replace-examples -- storymap/map.rlt2.html
+npm run copy-examples -- storymap/map.rlt2.html
+```
+
+The first command updates the selected HTML and preserves companion scripts.
+The second refuses to overwrite an existing TypeScript file. The draft
+still needs module imports and TypeScript conversion. For browser checks,
+`npm run serve-examples` builds TypeScript against HTML from the release
+tag in a temporary directory.
+
+RLT2 uses the upstream `map.rlt.js` entry. The Geoportail loader has an
+additional Shannon helper. The vector-tile example references a vendored
+OpenLayers 6 build, which the script removes when substituting a TypeScript
+bundle. The existing `map.layer.3D.2` port now matches the release HTML
+filename on case-sensitive filesystems.
+
 ## Remaining examples
 
 The 11 unmatched paths below were checked against the ol-ext `v4.0.39`

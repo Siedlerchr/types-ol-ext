@@ -510,7 +510,7 @@ The declaration inventory was reconciled against the release and the module deci
 
 - `layer/Geoportail`: reviewed constructor overloads, inherited tile API, capability registry and callback-based loaders. Removed invented source methods and a nonexistent named capability export, corrected key spelling and registration return, and documented the actual callback object. Type checks cover construction and callbacks; Node verified missing arguments and registration returns. Live service requests were not tested.
 
-- `layer/Maplibre`: compared constructor, style hooks and inheritance with release source and added the style option with TSDoc. Type checks cover style configuration. The release import and inheritance failures and browser follow-up are recorded above; `getStyle` was not runtime-tested.
+- `layer/Maplibre`: compared constructor, style hooks and inheritance with release source. The layer accepts the style option and a general OpenLayers source, including the attribution-only `Source` used by the upstream demo. Type checks cover both. The release import and inheritance failures and browser follow-up are recorded above. The browser follow-up left `getStyle` unverified.
 
 - `layer/AnimatedCluster`: reviewed constructor, source replacement and render hooks. Corrected nullable source detachment and documented/exported animation options; cluster tracking and render hooks are private. Type checks and a Node check cover zero duration and detachment. Cluster rendering was not tested in this round.
 
