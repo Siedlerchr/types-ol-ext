@@ -5,18 +5,16 @@ Updated 2026-12-23. The declaration audit is complete within the documented scop
 - Branch `audit/ol-ext-4.0.39`, draft PR https://github.com/Siedlerchr/types-ol-ext/pull/212. The audit uses ol-ext 4.0.39 and OpenLayers 10.11.0. The project release version was not changed.
 - Controls, interactions, sources, geometry, rendering, styles, formats, overlays, legends, animations, inputs and utilities have module decisions recorded. Named exports, prototype extensions and option candidates were reconciled against the release, with private and excluded modules documented.
 - The final integrated `make -f docs/audit-status.mk audit-verify` passed: `npm test` includes the full unsuppressed example compilation; `npm run lint` and `git diff --check` passed. A previous clean isolated `npm ci` installed TypeScript 5.9.3 and OpenLayers 10.11.0; dependencies have not changed since that check.
-- Contour, StrokeImage and animation examples were exercised in Chrome. Upstream PR https://github.com/Viglino/ol-ext/pull/1194 contains the separately validated import and inheritance fixes; they are not part of release 4.0.39. ExportMap map export still has a compose-event context limitation.
+- Contour, StrokeImage and animation examples were exercised in Chrome. The import and inheritance fixes merged upstream on 2026-11-14, including TinkerBell's filename casing. The npm release 4.0.39 still requires the TinkerBell webpack alias. ExportMap map export still has a compose-event context limitation. [Upstream PR #1194](https://github.com/Viglino/ol-ext/pull/1194)
 - Known limits include missing `proj4` for InseeBin/DFCI, upstream import and runtime defects, FontSymbol fill/stroke nullability and prototype-augmentation constraints. Live services, many browser interactions and some rendering paths were not tested. See the detailed report for exact triggers, evidence and limitations.
 - Preserve `.scratch/` and `.codegraph/`; they are intentionally untracked. Run `make -f docs/audit-status.mk audit-status` for this checkpoint and `make -f docs/audit-status.mk audit-plan` for the plan states.
 
 ## Example migration
 
 The ol-ext `v4.0.39` tag contains 241 example HTML pages. The working tree
-has 234 matching TypeScript entry points. The
-[migration inventory](ol-ext-example-ports.md#remaining-examples) lists
-the seven unmatched pages. Of these, three use OpenLayers and ol-ext and still
-need ports. Two standalone MapLibre demos, a bookmarklet and the superseded
-Pirates demo account for the other four.
+has 237 matching TypeScript entry points. The OpenLayers and ol-ext example
+migration is complete. The [migration inventory](ol-ext-example-ports.md#pages-outside-the-migration)
+lists the four pages outside its scope.
 
 ### Upstream issues found during the migration review
 
@@ -72,7 +70,15 @@ Pirates demo account for the other four.
 - The RLT2 and RLT3 scripts parse an absent saved position when their
   button is clicked before a map location is selected. An early WFS
   request failure can also leave their loading dialog open because the
-  cleanup runs only after the image-loading loop.
+  cleanup runs only after the image-loading loop. Both ports handle these
+  paths and support cancelling the active request.
+- RLT3 calls GeoTIFF's `readRGB()` and then treats the result as three
+  planar channels. GeoTIFF returns interleaved RGB by default. The port
+  explicitly requests interleaved data and converts it to canvas RGBA.
+- The Geoportail loader reads `metakey` instead of `metaKey` in its
+  freehand selection condition. Its Shannon helper also assigns to an
+  undeclared `feature` variable. The port supports Ctrl and Command
+  drag selection and keeps the Shannon calculation state local.
 - `storymap/map.rlt.html` leaves its timeline playback timer running
   when the recording is stopped manually. Its 2016–2020 and 2021–2023
   WMTS capability records also reuse the 2011–2015 titles. The port stops

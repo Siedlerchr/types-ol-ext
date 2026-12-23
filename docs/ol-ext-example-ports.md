@@ -268,6 +268,17 @@ palette, and offered the edited style as `custom.json`. The WFS startup
 check left live feature downloads unverified. The server was stopped
 after each run.
 
+## Geoportail loader and aerial survey ports
+
+The loader, RLT2 and RLT3 passed Air Chrome startup. A mocked WFS tile
+exercised area selection, loading, Shannon calculation, and GeoJSON export
+in the loader. The export preserved numeric zero values. Both RLT pages
+decoded a local GeoTIFF fixture from a mocked aerial survey result. RLT2
+also offered the footprint GeoJSON download. A separate public WFS
+request confirmed the imagery and dataset response shapes. The fixture
+checks left live TIFF downloads unverified. The server was stopped
+after each run.
+
 ## Conversion scripts
 
 The [example migration tools](../tools/example-migration/README.md) document
@@ -275,19 +286,11 @@ inventory, draft conversion, builds and Air Chrome checks. The tools are
 excluded from the npm package. The `map.layer.3D.2` entry matches the
 release HTML filename on case-sensitive filesystems.
 
-## Remaining examples
+## Pages outside the migration
 
-The seven unmatched paths below were checked against the ol-ext `v4.0.39`
-tag. Drafts outside `examples/` do not count as ports.
-
-| Area | OpenLayers and ol-ext pages still to port |
-| --- | --- |
-| Utilities | `misc/geoportail.loader.html` |
-| Story maps | `storymap/map.rlt2.html`, `storymap/map.rlt3.html` |
-
-The Geoportail loader and the RLT2 and RLT3 pages load their main code from
-sibling JavaScript files. RLT2 uses tiff.js and
-RLT3 uses GeoTIFF.js, so each exercises a separate image-loading path.
+The ol-ext `v4.0.39` tag contains 241 example HTML pages, and 237 have
+matching TypeScript entry points. Four pages fall outside the migration
+scope.
 
 Two standalone MapLibre pages, `layer/map.maplibre.gl.html` and
 `misc/maplibre.gl.html`, sit outside the OpenLayers and ol-ext port count.

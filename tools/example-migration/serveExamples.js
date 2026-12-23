@@ -46,8 +46,12 @@ for (const example of examples) {
       if (usesMapLibreLayer && /\/(?:maplibre-gl@|three@)/.test(src)) return ''
       // These ports import the corresponding ol-ext modules in their bundles.
       const bundledExtras = {
+        'examples/layer/map.layer.geoportail.wfs.html': /FileSaver(?:\.min)?\.js/i,
         'examples/layer/map.layer.gppvtile.html': /\/(?:chroma\.min\.cjs|spectrum\.min\.js)/,
+        'examples/misc/geoportail.loader.html': /(?:geoportail\.loader\.shannon\.js|FileSaver(?:\.min)?\.js)/i,
         'examples/storymap/geotiff.html': /\/npm\/geotiff$/,
+        'examples/storymap/map.rlt2.html': /FileSaver(?:\.min)?\.js/i,
+        'examples/storymap/map.rlt3.html': /(?:\/npm\/geotiff$|FileSaver(?:\.min)?\.js)/i,
         'examples/style/map.fontawesome.5.html': /\/FontAwesome(?:5)?Def\.js/i,
         'examples/filter/map.filter.texture.html': /\/TextureImage\.js/i,
         'examples/style/map.style.font.html': /\/(?:FontMaki(?:2)?Def|FontAwesomeDef)\.js/i,

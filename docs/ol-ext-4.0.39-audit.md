@@ -20,7 +20,7 @@ Comparisons use upstream tag `v4.0.39`. This is a working audit record, not a cl
 
 ## Upstream fix validation (2026-11-13)
 
-[Upstream PR #1194](https://github.com/Viglino/ol-ext/pull/1194) is open at `fc9108e0`. It fixes import casing/extensions, jsPDF and MapLibre package imports, Maplibre's element-helper import, and Maplibre/TextPath inheritance from modern OpenLayers classes. The compatibility helper remains exported; no source classes on the PR branch still use it. Release 4.0.39 observations below remain applicable to that release.
+[Upstream PR #1194](https://github.com/Viglino/ol-ext/pull/1194) merged on 2026-11-14 as `2729963`. It fixes import casing/extensions, jsPDF and MapLibre package imports, Maplibre's element-helper import, and Maplibre/TextPath inheritance from modern OpenLayers classes. The TinkerBell casing fix is `40e3957`, and upstream `master` now imports `getMapCanvas.js` with the correct case. The npm release 4.0.39 still has the old casing and needs the example build's webpack alias.
 
 - Chrome with OpenLayers 10.11.0 and MapLibre GL 6.18.0 rendered a local style URL and GeoJSON polygon; a WebGL pixel read matched `[255, 85, 0, 255]`. Center, zoom, rotation and opacity synchronized. The test bundle explicitly configured the MapLibre worker URL.
 - TextPath defaults, custom options and inherited Text methods passed. The actual gulpfile transformation preserved `ol.style.TextPath`; transformed code constructed and drew canvas text in Chrome. Maplibre's `mapboxgl.Map` global reference is retained. The complete minified distribution and full legacy example UI were not tested.

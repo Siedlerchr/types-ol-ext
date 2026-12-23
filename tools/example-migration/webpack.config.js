@@ -24,6 +24,8 @@ module.exports = {
     alias: {
       // Use the ESM entry with the same OpenLayers classes as the examples.
       'ol-mapbox-style$': path.resolve(path.dirname(require.resolve('ol-mapbox-style')), '../src/index.js'),
+      // Reuse the browser-compatible module that OpenLayers imports.
+      'geotiff$': path.resolve(path.dirname(require.resolve('geotiff')), '../dist-module/geotiff.js'),
       // ol-ext 4.0.39's TinkerBell import has the wrong case on Linux.
       '../util/getMapcanvas.js$': require.resolve('ol-ext/util/getMapCanvas.js'),
     },
