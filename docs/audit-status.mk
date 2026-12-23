@@ -10,26 +10,21 @@ AUDIT_STATE := complete
 # Porting the remaining upstream examples is a separate follow-up to the audit.
 # Load results and upstream issues are recorded in docs/ol-ext-example-ports.md.
 EXAMPLE_PORTS_STATE := in progress
-EXAMPLE_PORTS_LAST_ROUND := 6 data processing and vector-tile ports
-EXAMPLE_LOAD_CHECK := 6 new pages passed Chrome startup checks across initial and follow-up runs
+EXAMPLE_PORTS_LAST_ROUND := 5 habitat, land-cover and statistics ports in the working tree
+EXAMPLE_LOAD_CHECK := 3 pages started cleanly in Chrome and 2 WFS pages logged DNS failures
 
 # Refresh the complete unmatched-page snapshot with:
 # python3 scripts/example-inventory.py --update-status
 # Some entries may be support or standalone pages rather than map examples.
 
 # BEGIN GENERATED MISSING EXAMPLES
-# 22 upstream HTML files without a matching TypeScript port.
+# 17 upstream HTML files without a matching TypeScript port.
 #   hackmacarte.html (inline scripts: 0)
-#   layer/map.carhab.html (inline scripts: 1)
-#   layer/map.carhab.wfs.html (inline scripts: 1)
-#   layer/map.layer.clc.wfs.html (inline scripts: 1)
 #   layer/map.layer.geoportail.wfs.html (inline scripts: 0)
 #   layer/map.layer.gppvtile.html (inline scripts: 0)
 #   layer/map.layer.maplibre copy.html (inline scripts: 1)
 #   layer/map.layer.maplibre.html (inline scripts: 1)
-#   layer/map.layer.ocsge.html (inline scripts: 1)
 #   layer/map.maplibre.gl.html (inline scripts: 0)
-#   layer/map.stat.wfs.html (inline scripts: 1)
 #   map.pirate-old.html (inline scripts: 1)
 #   misc/geoportail.loader.html (inline scripts: 0)
 #   misc/map.awesome.gpp.html (inline scripts: 1)
@@ -59,7 +54,7 @@ FINAL_CHECK_STATE := complete
 audit-status:
 	@printf 'Upstream: %s\nOpenLayers: %s\nState: %s\nLast round: %s (%s)\n\n' '$(AUDIT_UPSTREAM)' '$(AUDIT_OPENLAYERS)' '$(AUDIT_STATE)' '$(AUDIT_LAST_ROUND)' '$(AUDIT_LAST_COMMIT)'
 	@cat docs/ol-ext-audit-progress.md
-	@printf '\nExample ports: %s (last round: %s)\n' '$(EXAMPLE_PORTS_STATE)' '$(EXAMPLE_PORTS_LAST_ROUND)'
+	@printf '\nExample ports: %s (last round: %s)\nChrome startup: %s\n' '$(EXAMPLE_PORTS_STATE)' '$(EXAMPLE_PORTS_LAST_ROUND)' '$(EXAMPLE_LOAD_CHECK)'
 
 # Each target describes a step in .scratch/to-plan/ol-ext-declaration-audit.md.
 audit-plan: audit-baseline audit-missing-modules audit-existing-declarations \
@@ -94,7 +89,7 @@ audit-verify:
 
 # Lists unmatched upstream HTML pages; some may be support or standalone pages.
 example-ports-status:
-	@printf 'Example ports: %s\nLast round: %s\n\n' '$(EXAMPLE_PORTS_STATE)' '$(EXAMPLE_PORTS_LAST_ROUND)'
+	@printf 'Example ports: %s\nLast round: %s\nChrome startup: %s\n\n' '$(EXAMPLE_PORTS_STATE)' '$(EXAMPLE_PORTS_LAST_ROUND)' '$(EXAMPLE_LOAD_CHECK)'
 	@python3 scripts/example-inventory.py
 
 # Start the example server first and pass the IDE-provided browser CLI path.

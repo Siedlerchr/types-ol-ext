@@ -212,3 +212,37 @@ outside the startup check.
   in the dialog and scopes each layer to its loop.
 - The LiDAR example divided by the elevation range without checking for a
   flat input. The port handles equal elevations and skips malformed rows.
+
+## Habitat, land-cover and statistics checkpoint
+
+The working tree contains five additional TypeScript entry points.
+`layer/map.carhab.ts`, `layer/map.carhab.wfs.ts`,
+`layer/map.layer.clc.wfs.ts`, `layer/map.layer.ocsge.ts` and
+`layer/map.stat.wfs.ts` all compile and are served from the release HTML.
+Chrome started CarHab, CLC WFS and OCS GE without console errors. The
+CarHab WFS and Statistics WFS pages loaded their bundles and logged DNS
+errors on startup. The check covered initial loading. Map interactions,
+calculations and exports still need verification. See the
+[audit progress](ol-ext-audit-progress.md#example-migration) for upstream
+findings.
+
+## Remaining examples
+
+The 17 unmatched paths below were checked against the ol-ext `v4.0.39`
+tag. Drafts outside `examples/` do not count as ports.
+
+| Area | OpenLayers and ol-ext pages still to port |
+| --- | --- |
+| Layers | `layer/map.layer.geoportail.wfs.html`, `layer/map.layer.gppvtile.html`, `layer/map.layer.maplibre.html`, `layer/map.layer.maplibre copy.html` |
+| Utilities | `misc/geoportail.loader.html`, `misc/map.awesome.gpp.html`, `misc/map.georef2wmts.html` |
+| Story maps | `storymap/geotiff.html`, `storymap/map.control.timemap.html`, `storymap/map.rlt.html`, `storymap/map.rlt2.html`, `storymap/map.rlt3.html` |
+| Styles | `style/map.style.flowarrow.html` |
+
+The Geoportail WFS, vector tile and loader pages and the RLT2 and RLT3 pages
+load their main code from sibling JavaScript files. RLT2 uses tiff.js and
+RLT3 uses GeoTIFF.js, so each exercises a separate image-loading path.
+
+Two standalone MapLibre pages, `layer/map.maplibre.gl.html` and
+`misc/maplibre.gl.html`, sit outside the OpenLayers and ol-ext port count.
+`hackmacarte.html` is a bookmarklet and `map.pirate-old.html` is superseded
+by the ported `map/map.pirate.html`.

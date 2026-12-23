@@ -9,7 +9,7 @@ import {
   Polygon,
 } from 'ol/geom';
 
-interface JstsGeometry {
+export interface JstsGeometry {
   intersection(other: JstsGeometry): JstsGeometry;
   isEmpty(): boolean;
 }
