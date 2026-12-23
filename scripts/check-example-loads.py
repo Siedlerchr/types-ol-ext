@@ -10,6 +10,7 @@ import re
 import subprocess
 from pathlib import Path
 from urllib.error import HTTPError, URLError
+from urllib.parse import quote
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,7 +42,7 @@ def main():
             relative = example.relative_to(ROOT).with_suffix('.html').as_posix()
             if args.match and not any(match in relative for match in args.match):
                 continue
-            url = f'{args.base_url.rstrip("/")}/{relative}'
+            url = f'{args.base_url.rstrip("/")}/{quote(relative)}'
             try:
                 with urlopen(url, timeout=5) as response:
                     html = response.read().decode('utf-8', errors='replace')

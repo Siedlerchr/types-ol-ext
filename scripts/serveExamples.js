@@ -16,6 +16,7 @@ const archive = execFileSync('git', ['-C', upstream, 'archive', tag, 'examples',
 })
 execFileSync('tar', ['-xf', '-', '-C', temp], { input: archive })
 fs.copyFileSync(path.join(root, 'node_modules/ol/ol.css'), path.join(temp, 'ol.css'))
+fs.copyFileSync(path.join(root, 'node_modules/maplibre-gl/dist/maplibre-gl.css'), path.join(temp, 'maplibre-gl.css'))
 const examples = glob.sync('examples/**/*.ts', { cwd: root })
 const available = []
 for (const example of examples) {
@@ -31,6 +32,7 @@ for (const example of examples) {
   const bundleName = path.basename(example, '.ts') + '.js'
   const bundleScript = `<script src="${bundleName}"></script>`
   const usesPaintMap = portSource.includes('/.shared/paint')
+  const usesMapLibreLayer = portSource.includes('/.shared/maplibre-layer')
   html = html.replace(scriptTag, (whole, attrs, body) => {
     const src = scriptSource(attrs)
     if (src) {
@@ -41,6 +43,7 @@ for (const example of examples) {
       }
       if (usesPaintMap && (src === './paint.js' || /FileSaver(?:\.min)?\.js/i.test(src))) return ''
       if (isRuntimeScript(src)) return ''
+      if (usesMapLibreLayer && /\/(?:maplibre-gl@|three@)/.test(src)) return ''
       // These ports import the corresponding ol-ext modules in their bundles.
       const bundledExtras = {
         'examples/storymap/geotiff.html': /\/npm\/geotiff$/,
@@ -77,6 +80,9 @@ for (const example of examples) {
     continue
   }
   html = html.replace(/https:\/\/cdn\.jsdelivr\.net\/npm\/ol@latest\/ol\.css|\.\.\/ol\/v[^/]+\/+ol\.css/g, '/ol.css')
+  if (usesMapLibreLayer) {
+    html = html.replace(/https:\/\/unpkg\.com\/maplibre-gl@[^/]+\/dist\/mapbox-gl\.css/g, '/maplibre-gl.css')
+  }
   fs.writeFileSync(htmlPath, html)
   available.push(relative)
 }

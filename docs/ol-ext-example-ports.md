@@ -250,6 +250,15 @@ the timeline from 1948 to 1954. Manually stopping it cleared the recording
 indicator and produced a video URL for the preview. The check covered the
 local mission images and a short recording. The server was stopped.
 
+## OpenLayers and MapLibre comparison ports
+
+Both pages passed Air Chrome startup. The comparison page loaded its local
+style and received successful IGN sprite and vector tile responses. The
+startup check also exercised side-by-side and swipe controls. The second
+page rendered a MapLibre canvas and its persistent swipe control. The ports
+share an example-local layer backed by MapLibre 5. The example server was
+stopped after each run.
+
 ## Conversion scripts
 
 The legacy conversion commands take explicit paths relative to `examples/`.
@@ -275,12 +284,12 @@ filename on case-sensitive filesystems.
 
 ## Remaining examples
 
-The 11 unmatched paths below were checked against the ol-ext `v4.0.39`
+The nine unmatched paths below were checked against the ol-ext `v4.0.39`
 tag. Drafts outside `examples/` do not count as ports.
 
 | Area | OpenLayers and ol-ext pages still to port |
 | --- | --- |
-| Layers | `layer/map.layer.geoportail.wfs.html`, `layer/map.layer.gppvtile.html`, `layer/map.layer.maplibre.html`, `layer/map.layer.maplibre copy.html` |
+| Layers | `layer/map.layer.geoportail.wfs.html`, `layer/map.layer.gppvtile.html` |
 | Utilities | `misc/geoportail.loader.html` |
 | Story maps | `storymap/map.rlt2.html`, `storymap/map.rlt3.html` |
 

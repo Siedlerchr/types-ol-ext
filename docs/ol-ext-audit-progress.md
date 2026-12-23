@@ -12,9 +12,9 @@ Updated 2026-12-23. The declaration audit is complete within the documented scop
 ## Example migration
 
 The ol-ext `v4.0.39` tag contains 241 example HTML pages. The working tree
-has 230 matching TypeScript entry points. The
+has 232 matching TypeScript entry points. The
 [migration inventory](ol-ext-example-ports.md#remaining-examples) lists
-the 11 unmatched pages. Of these, seven use OpenLayers and ol-ext and still
+the nine unmatched pages. Of these, five use OpenLayers and ol-ext and still
 need ports. Two standalone MapLibre demos, a bookmarklet and the superseded
 Pirates demo account for the other four.
 
@@ -35,6 +35,8 @@ Pirates demo account for the other four.
   OpenLayers source used for attribution in the upstream example. The
   release still needs the implementation fixes tracked in
   [upstream PR #1194](https://github.com/Viglino/ol-ext/pull/1194).
+  Both example ports use an example-local OpenLayers layer and the
+  MapLibre 5 renderer so they can run against the audited release.
 - `layer/map.layer.maplibre copy.html` defines its own layer and calls
   `ol.layer.Layer.call(this, options)`. That constructor call is
   incompatible with the OpenLayers 10 class. The copy exercises a distinct
