@@ -8,11 +8,11 @@
     "test": "tsc -p tsconfig.json --pretty false && tsc -p examples/tsconfig.json --noEmit --pretty false",
     "lint": "tsc -p tsconfig.lint.json --pretty && eslint --ignore-path .eslintignore --ext .js,.ts",
     "dtslint": "dtslint types",
-    "replace-examples": "node scripts/replaceExampleHtmlJsTags.js",
-    "copy-examples": "node scripts/copyExampleBackupJsToTs.js",
-    "build-examples": "webpack -c examples/webpack.config.js --progress --color",
+    "replace-examples": "node tools/example-migration/replaceExampleHtmlJsTags.js",
+    "copy-examples": "node tools/example-migration/copyExampleBackupJsToTs.js",
+    "build-examples": "webpack -c tools/example-migration/webpack.config.js --progress --color",
     "prepare-npm": "rm -rf ./npm && cp -r @types/ol-ext ./npm && cp package.json ./npm/ && cp README.md ./npm/ && cp LICENSE ./npm/",
-    "serve-examples": "node scripts/serveExamples.js"
+    "serve-examples": "node tools/example-migration/serveExamples.js"
   },
   "repository": {
     "type": "git",

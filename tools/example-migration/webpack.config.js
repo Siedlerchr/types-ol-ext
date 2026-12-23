@@ -13,7 +13,7 @@ module.exports = {
     return entries
   },
   output: {
-    path: path.resolve(__dirname, '..', 'ol-ext', 'examples'),
+    path: path.resolve(__dirname, '../../ol-ext', 'examples'),
     filename: '[name].js',
   },
   target: 'web',

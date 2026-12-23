@@ -2,7 +2,7 @@ const fs = require('fs')
 const path = require('path')
 const { examplePages } = require('./exampleScripts')
 
-const root = path.resolve(__dirname, '..')
+const root = path.resolve(__dirname, '../..')
 
 try {
   const plans = examplePages(process.argv.slice(2)).map(page => {

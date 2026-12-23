@@ -7,7 +7,7 @@ const {
   scriptTag, scriptSource, isRuntimeScript, isInlineEntry, isExternalEntry,
 } = require('./exampleScripts')
 
-const root = path.resolve(__dirname, '..')
+const root = path.resolve(__dirname, '../..')
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'ol-ext-examples-'))
 const upstream = path.join(root, 'ol-ext')
 const tag = process.env.OL_EXT_TAG || 'v4.0.39'
@@ -88,7 +88,7 @@ for (const example of examples) {
 }
 console.log('Building examples into', temp)
 execFileSync(path.join(root, 'node_modules/.bin/webpack'), [
-  '-c', path.join(root, 'examples/webpack.config.js'), '--output-path', path.join(temp, 'examples'),
+  '-c', path.join(__dirname, 'webpack.config.js'), '--output-path', path.join(temp, 'examples'),
 ], { cwd: root, stdio: 'inherit' })
 const port = process.env.PORT || '8765'
 console.log(`Available TypeScript examples (${tag}):`)

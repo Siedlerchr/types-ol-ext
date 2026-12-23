@@ -4,7 +4,7 @@ const {
   scriptTag, scriptSource, isRuntimeScript, isInlineEntry, isExternalEntry, examplePages,
 } = require('./exampleScripts')
 
-const upstream = path.resolve(__dirname, '../ol-ext/examples')
+const upstream = path.resolve(__dirname, '../../ol-ext/examples')
 
 try {
   const plans = examplePages(process.argv.slice(2)).map(page => {

@@ -14,7 +14,7 @@ EXAMPLE_PORTS_LAST_ROUND := 2 OpenLayers and MapLibre comparison pages
 EXAMPLE_LOAD_CHECK := 2 pages passed Air Chrome startup checks
 
 # Refresh the complete unmatched-page snapshot with:
-# python3 scripts/example-inventory.py --update-status
+# python3 tools/example-migration/example-inventory.py --update-status
 # Some entries may be support or standalone pages rather than map examples.
 
 # BEGIN GENERATED MISSING EXAMPLES
@@ -82,9 +82,9 @@ audit-verify:
 # Lists unmatched upstream HTML pages; some may be support or standalone pages.
 example-ports-status:
 	@printf 'Example ports: %s\nLast round: %s\nChrome startup: %s\n\n' '$(EXAMPLE_PORTS_STATE)' '$(EXAMPLE_PORTS_LAST_ROUND)' '$(EXAMPLE_LOAD_CHECK)'
-	@python3 scripts/example-inventory.py
+	@python3 tools/example-migration/example-inventory.py
 
 # Start the example server first and pass the IDE-provided browser CLI path.
 example-load-check:
 	@test -n "$(CHROME_DEVTOOLS)" || (printf 'Set CHROME_DEVTOOLS to the Chrome DevTools CLI path.\n' && exit 1)
-	@python3 scripts/check-example-loads.py "$(CHROME_DEVTOOLS)"
+	@python3 tools/example-migration/check-example-loads.py "$(CHROME_DEVTOOLS)"
