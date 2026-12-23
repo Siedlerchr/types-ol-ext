@@ -21,6 +21,8 @@ type TileWFSOnSignature<Return> =
   &
   OnSignature<'overload', OverloadEvent, Return>
   &
+  ((type: Array<'tileloadstart' | 'tileloadend' | 'tileloaderror'>, listener: (event: TileLoadEvent | TileLoadErrorEvent) => unknown) => Return extends void ? void : Return[])
+  &
   CombinedOnSignature<Types | EventTypes | 'change' | 'error' | 'propertychange' | 'addfeature' | 'changefeature' | 'clear' | 'featuresloadend' | 'featuresloaderror' | 'featuresloadstart' | 'removefeature' | 'tileloadend' | 'tileloaderror' | 'tileloadstart' | 'overload', Return>
 
 export type WFSVersion = '1.0.0' | '1.1.0' | '2.0.0'

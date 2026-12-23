@@ -12,9 +12,9 @@ Updated 2026-12-23. The declaration audit is complete within the documented scop
 ## Example migration
 
 The ol-ext `v4.0.39` tag contains 241 example HTML pages. The working tree
-has 232 matching TypeScript entry points. The
+has 234 matching TypeScript entry points. The
 [migration inventory](ol-ext-example-ports.md#remaining-examples) lists
-the nine unmatched pages. Of these, five use OpenLayers and ol-ext and still
+the seven unmatched pages. Of these, three use OpenLayers and ol-ext and still
 need ports. Two standalone MapLibre demos, a bookmarklet and the superseded
 Pirates demo account for the other four.
 
@@ -29,6 +29,14 @@ Pirates demo account for the other four.
   the cached feature count to `maxFeatures`, the per-request result limit.
   The declaration keeps both options. The release implementation prevents
   using them as independent limits.
+- The Geoportail WFS example's default value omits the `key|type` separator
+  that its source selection expects, so a first visit can query an empty
+  type name. It also removes zero and false attribute values when asked
+  to omit null values. The port reads the actual selection and preserves
+  zero and false in exports.
+- The vector-tile style editor loads the legacy OpenLayers 6 build and a
+  global ol-mapbox-style adapter. The port uses the module adapter with the
+  same OpenLayers classes as the other examples.
 - The packaged `layer/Maplibre` module imports `maplibre-gl.js` and an
   unavailable named element helper, then calls the OpenLayers layer
   constructor as a function. The declaration now accepts the ordinary

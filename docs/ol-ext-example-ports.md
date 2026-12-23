@@ -259,6 +259,15 @@ page rendered a MapLibre canvas and its persistent swipe control. The ports
 share an example-local layer backed by MapLibre 5. The example server was
 stopped after each run.
 
+## Geoportail WFS and vector-tile style editor ports
+
+Both pages passed Air Chrome startup. A local commune fixture exercised
+the WFS layer selector and commune export UI. The vector-tile editor loaded
+the live Géoplateforme style and sprites, changed theme visibility and
+palette, and offered the edited style as `custom.json`. The WFS startup
+check left live feature downloads unverified. The server was stopped
+after each run.
+
 ## Conversion scripts
 
 The [example migration tools](../tools/example-migration/README.md) document
@@ -268,17 +277,16 @@ release HTML filename on case-sensitive filesystems.
 
 ## Remaining examples
 
-The nine unmatched paths below were checked against the ol-ext `v4.0.39`
+The seven unmatched paths below were checked against the ol-ext `v4.0.39`
 tag. Drafts outside `examples/` do not count as ports.
 
 | Area | OpenLayers and ol-ext pages still to port |
 | --- | --- |
-| Layers | `layer/map.layer.geoportail.wfs.html`, `layer/map.layer.gppvtile.html` |
 | Utilities | `misc/geoportail.loader.html` |
 | Story maps | `storymap/map.rlt2.html`, `storymap/map.rlt3.html` |
 
-The Geoportail WFS, vector tile and loader pages and the RLT2 and RLT3 pages
-load their main code from sibling JavaScript files. RLT2 uses tiff.js and
+The Geoportail loader and the RLT2 and RLT3 pages load their main code from
+sibling JavaScript files. RLT2 uses tiff.js and
 RLT3 uses GeoTIFF.js, so each exercises a separate image-loading path.
 
 Two standalone MapLibre pages, `layer/map.maplibre.gl.html` and

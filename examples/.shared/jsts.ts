@@ -10,7 +10,10 @@ import {
 } from 'ol/geom';
 
 export interface JstsGeometry {
+  buffer(distance: number): JstsGeometry;
+  difference(other: JstsGeometry): JstsGeometry;
   intersection(other: JstsGeometry): JstsGeometry;
+  intersects(other: JstsGeometry): boolean;
   isEmpty(): boolean;
 }
 

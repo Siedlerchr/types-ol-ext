@@ -46,6 +46,7 @@ for (const example of examples) {
       if (usesMapLibreLayer && /\/(?:maplibre-gl@|three@)/.test(src)) return ''
       // These ports import the corresponding ol-ext modules in their bundles.
       const bundledExtras = {
+        'examples/layer/map.layer.gppvtile.html': /\/(?:chroma\.min\.cjs|spectrum\.min\.js)/,
         'examples/storymap/geotiff.html': /\/npm\/geotiff$/,
         'examples/style/map.fontawesome.5.html': /\/FontAwesome(?:5)?Def\.js/i,
         'examples/filter/map.filter.texture.html': /\/TextureImage\.js/i,

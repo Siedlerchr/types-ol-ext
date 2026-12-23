@@ -108,6 +108,10 @@ oil.set('custom', 'value')
 const wfs = new TileWFS({ url: 'https://example.com/wfs', typeName: 'roads', maxFeatures: 100 })
 wfs.on('tileloadstart', event => { event.loading; event.loaded })
 wfs.on('tileloaderror', event => { event.error; event.loaded })
+wfs.on(['tileloadstart', 'tileloadend', 'tileloaderror'], event => {
+  event.loading
+  if (event.type === 'tileloaderror') event.error
+})
 wfs.on('overload', event => { event.returned; event.total })
 const overpass = new Overpass({ filter: ['building'], attributions: () => 'OpenStreetMap' })
 overpass.clear(true)
