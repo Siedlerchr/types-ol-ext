@@ -10,15 +10,15 @@ AUDIT_STATE := complete
 # Porting the remaining upstream examples is a separate follow-up to the audit.
 # Load results and upstream issues are recorded in docs/ol-ext-example-ports.md.
 EXAMPLE_PORTS_STATE := in progress
-EXAMPLE_PORTS_LAST_ROUND := 2 Geoportail catalogue and georeferenced tile export ports
-EXAMPLE_LOAD_CHECK := 2 pages passed Air Chrome startup checks
+EXAMPLE_PORTS_LAST_ROUND := historical aerial imagery timeline and recording port
+EXAMPLE_LOAD_CHECK := Air Chrome startup and short recording passed
 
 # Refresh the complete unmatched-page snapshot with:
 # python3 scripts/example-inventory.py --update-status
 # Some entries may be support or standalone pages rather than map examples.
 
 # BEGIN GENERATED MISSING EXAMPLES
-# 12 upstream HTML files without a matching TypeScript port.
+# 11 upstream HTML files without a matching TypeScript port.
 #   hackmacarte.html (inline scripts: 0)
 #   layer/map.layer.geoportail.wfs.html (inline scripts: 0)
 #   layer/map.layer.gppvtile.html (inline scripts: 0)
@@ -28,7 +28,6 @@ EXAMPLE_LOAD_CHECK := 2 pages passed Air Chrome startup checks
 #   map.pirate-old.html (inline scripts: 1)
 #   misc/geoportail.loader.html (inline scripts: 0)
 #   misc/maplibre.gl.html (inline scripts: 0)
-#   storymap/map.rlt.html (inline scripts: 1)
 #   storymap/map.rlt2.html (inline scripts: 0)
 #   storymap/map.rlt3.html (inline scripts: 0)
 # END GENERATED MISSING EXAMPLES

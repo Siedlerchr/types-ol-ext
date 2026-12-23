@@ -12,9 +12,9 @@ Updated 2026-12-23. The declaration audit is complete within the documented scop
 ## Example migration
 
 The ol-ext `v4.0.39` tag contains 241 example HTML pages. The working tree
-has 229 matching TypeScript entry points. The
+has 230 matching TypeScript entry points. The
 [migration inventory](ol-ext-example-ports.md#remaining-examples) lists
-the 12 unmatched pages. Of these, eight use OpenLayers and ol-ext and still
+the 11 unmatched pages. Of these, seven use OpenLayers and ol-ext and still
 need ports. Two standalone MapLibre demos, a bookmarklet and the superseded
 Pirates demo account for the other four.
 
@@ -53,5 +53,9 @@ Pirates demo account for the other four.
   button is clicked before a map location is selected. An early WFS
   request failure can also leave their loading dialog open because the
   cleanup runs only after the image-loading loop.
+- `storymap/map.rlt.html` leaves its timeline playback timer running
+  when the recording is stopped manually. Its 2016–2020 and 2021–2023
+  WMTS capability records also reuse the 2011–2015 titles. The port stops
+  playback with the recorder and labels both periods using their years.
 - The legacy `map.pirate-old.html` references missing PirateMap assets in
   the release. The current Pirates example already has a TypeScript port.

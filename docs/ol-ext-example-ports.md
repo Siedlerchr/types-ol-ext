@@ -243,16 +243,23 @@ tile export page accepted a local JSON georeference and PNG, then
 generated six PNG tile downloads in the fixture test. The browser check
 intercepted their download links. The server was stopped after each run.
 
+## Historical aerial imagery timeline port
+
+The historical imagery page passed Air Chrome startup. Recording advanced
+the timeline from 1948 to 1954. Manually stopping it cleared the recording
+indicator and produced a video URL for the preview. The check covered the
+local mission images and a short recording. The server was stopped.
+
 ## Remaining examples
 
-The 12 unmatched paths below were checked against the ol-ext `v4.0.39`
+The 11 unmatched paths below were checked against the ol-ext `v4.0.39`
 tag. Drafts outside `examples/` do not count as ports.
 
 | Area | OpenLayers and ol-ext pages still to port |
 | --- | --- |
 | Layers | `layer/map.layer.geoportail.wfs.html`, `layer/map.layer.gppvtile.html`, `layer/map.layer.maplibre.html`, `layer/map.layer.maplibre copy.html` |
 | Utilities | `misc/geoportail.loader.html` |
-| Story maps | `storymap/map.rlt.html`, `storymap/map.rlt2.html`, `storymap/map.rlt3.html` |
+| Story maps | `storymap/map.rlt2.html`, `storymap/map.rlt3.html` |
 
 The Geoportail WFS, vector tile and loader pages and the RLT2 and RLT3 pages
 load their main code from sibling JavaScript files. RLT2 uses tiff.js and
