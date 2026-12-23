@@ -40,6 +40,7 @@ for (const example of examples) {
       if (/openlayers\.org\/.*ol\.js|cdn\.jsdelivr\.net\/npm\/ol@[^/]+\/dist\/ol\.js|\.\.\/\.\.\/dist\/ol-ext\.js/i.test(attrs)) return ''
       // These ports import the corresponding ol-ext modules in their bundles.
       const bundledExtras = {
+        'examples/storymap/geotiff.html': /\/npm\/geotiff$/,
         'examples/style/map.fontawesome.5.html': /\/FontAwesome(?:5)?Def\.js/i,
         'examples/filter/map.filter.texture.html': /\/TextureImage\.js/i,
         'examples/style/map.style.font.html': /\/(?:FontMaki(?:2)?Def|FontAwesomeDef)\.js/i,

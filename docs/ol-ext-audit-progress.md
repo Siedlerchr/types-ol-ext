@@ -12,10 +12,9 @@ Updated 2026-12-23. The declaration audit is complete within the documented scop
 ## Example migration
 
 The ol-ext `v4.0.39` tag contains 241 example HTML pages. The working tree
-has 224 matching TypeScript entry points, including five uncommitted habitat,
-land-cover and statistics ports. All 224 are served by the example server.
-The [migration inventory](ol-ext-example-ports.md#remaining-examples) lists
-the 17 unmatched pages. Of these, 13 use OpenLayers and ol-ext and still
+has 227 matching TypeScript entry points. The
+[migration inventory](ol-ext-example-ports.md#remaining-examples) lists
+the 14 unmatched pages. Of these, 10 use OpenLayers and ol-ext and still
 need ports. Two standalone MapLibre demos, a bookmarklet and the superseded
 Pirates demo account for the other four.
 
@@ -31,7 +30,14 @@ Pirates demo account for the other four.
   incompatible with the OpenLayers 10 class. The copy exercises a distinct
   integration and needs a class-based port.
 - `style/map.style.flowarrow.html` can dispatch its initial selection before
-  the asynchronous CSV request fills the flow data. The port needs to
-  trigger the initial selection after the data arrives.
+  the asynchronous CSV request fills the flow data. The port waits for the
+  source features and the CSV before selecting the initial department.
+- `storymap/map.control.timemap.html` adds DropFile as a control even
+  though it is an interaction. Its playback stop condition also compares
+  the current date against the same minimum date in opposite directions.
+  The port registers the interaction and lets the playback button stop it.
+- The GeoTIFF thumbnail example waits on `getView()`, which can stay pending
+  when the OpenLayers source enters its error state. The port handles source
+  errors and accepts full TIFF responses when the host lacks range support.
 - The legacy `map.pirate-old.html` references missing PirateMap assets in
   the release. The current Pirates example already has a TypeScript port.
