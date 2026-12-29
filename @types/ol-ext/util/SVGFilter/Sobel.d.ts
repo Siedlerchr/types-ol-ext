@@ -1,8 +1,10 @@
-import SVGFilter from '../SVGFilter'
+import SVGFilter from '../SVGFilter.js'
 
 export interface Options {
+  id?: string;
   grayscale?: boolean;
   alpha?: boolean;
+  gamma?: number;
 }
 
 /** Apply a sobel filter on an image

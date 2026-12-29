@@ -1,6 +1,7 @@
-import type Control from 'ol/control/Control'
-import type { Options } from './LayerSwitcher'
-import LayerSwitcher from './LayerSwitcher'
+import type Control from 'ol/control/Control.js'
+import type { Map } from 'ol/index.js'
+import type { Options } from './LayerSwitcher.js'
+import LayerSwitcher from './LayerSwitcher.js'
 
 /** LayerShop a layer switcher with special controls to handle operation on layers.
  * @fires select
@@ -42,7 +43,7 @@ export default class LayerShop extends LayerSwitcher {
   /** Set the map instance the control is associated with.
    * @param {_ol_Map_} map The map instance.
    */
-  setMap(map: any): void;
+  setMap(map: Map | null): void;
 
   /** Get the bar element (to add new element in it)
    * @param {string} [position='top'] bar position bottom or top, default top

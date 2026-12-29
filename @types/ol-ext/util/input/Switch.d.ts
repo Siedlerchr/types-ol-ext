@@ -1,8 +1,8 @@
-import type { Options as CheckBoxOptions } from './Checkbox'
-import CheckBox from './Checkbox'
+import type { Options as CheckBoxOptions } from './Checkbox.js'
+import CheckBox from './Checkbox.js'
 
 export interface Options extends CheckBoxOptions {
-  clasName?: string;
+  className?: string;
   input?: Element;
   parent?: Element;
 }

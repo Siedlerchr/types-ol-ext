@@ -1,7 +1,8 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Coordinate } from 'ol/coordinate'
-import type { Style } from 'ol/style'
-import { Interaction } from 'ol/interaction'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Style } from 'ol/style.js'
+import type MapBrowserEvent from 'ol/MapBrowserEvent.js'
+import { Interaction } from 'ol/interaction.js'
 
 /** User actions that change the state of the map. Some are similar to controls,
  * but are not associated with a DOM element.
@@ -12,6 +13,7 @@ import { Interaction } from 'ol/interaction'
 export interface Options {
   targetStyle?: Style | Style[];
   composite?: string;
+  handleEvent?: (event: MapBrowserEvent) => boolean;
 }
 
 /** Handles coordinates on the center of the viewport.
@@ -35,7 +37,7 @@ export default class CenterTouch extends Interaction {
    * @param {_ol_Map_} map Map.
    * @api stable
    */
-  setMap(map: _ol_Map_): void;
+  setMap(map: _ol_Map_ | null): void;
 
   /**
    * Activate or deactivate the interaction.

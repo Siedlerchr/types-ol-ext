@@ -1,11 +1,13 @@
-import type { Vector as VectorSource } from 'ol/source'
-import type { Options as SelectOptions } from './SelectBase'
-import SelectBase from './SelectBase'
+import type { Vector as VectorSource } from 'ol/source.js'
+import type { Options as SelectOptions } from './SelectBase.js'
+import SelectBase from './SelectBase.js'
 
 export interface Options extends SelectOptions {
   className?: string;
   source?: VectorSource | VectorSource[];
   property?: string;
+  label?: string;
+  placeHolder?: string;
   onchoice?: () => void;
 }
 

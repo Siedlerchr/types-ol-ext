@@ -1,13 +1,13 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type { Style, Stroke, Fill } from 'ol/style'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type { Style, Stroke, Fill } from 'ol/style.js'
 
 export interface Options extends ControlOptions {
   style?: Style;
 }
 
-export default class CanvasBase extends ol_control_Control {
+export default class CanvasBase<StyleValue = Style> extends ol_control_Control {
   constructor(options?: Options);
 
   /**
@@ -17,21 +17,21 @@ export default class CanvasBase extends ol_control_Control {
    * @param {_ol_Map_} map Map.
    * @api stable
    */
-  setMap(map: _ol_Map_): void;
+  setMap(map: _ol_Map_ | null): void;
 
   /** Get canvas overlay
    */
-  getCanvas(map: _ol_Map_): HTMLCanvasElement;
+  getCanvas(map: _ol_Map_ | null): HTMLCanvasElement | null;
 
   /** Set Style
    * @api
    */
-  setStyle(style: Style): void;
+  setStyle(style?: Style): void;
 
   /** Get style
    * @api
    */
-  getStyle(): Style;
+  getStyle(): StyleValue;
 
   /** Get stroke
    * @api

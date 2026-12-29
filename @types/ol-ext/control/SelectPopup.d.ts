@@ -1,16 +1,17 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Vector as VectorSource } from 'ol/source'
-import type { Options as SelectOptions } from './SelectBase'
-import SelectBase from './SelectBase'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Vector as VectorSource } from 'ol/source.js'
+import type { Options as SelectOptions } from './SelectBase.js'
+import SelectBase from './SelectBase.js'
 
 export interface Options extends SelectOptions {
   className?: string;
   source?: VectorSource | VectorSource[];
   property?: string;
+  label?: string;
   max?: number;
-  selectAll?: number;
+  selectAll?: boolean;
   defaultLabel?: string;
-  onchoice: () => void;
+  onchoice?: () => void;
 }
 
 /**
@@ -39,10 +40,10 @@ export default class SelectPopup extends SelectBase {
    * Set the map instance the control associated with.
    * @param {_ol_Map_} map The map instance.
    */
-  setMap(map: _ol_Map_): void;
+  setMap(map: _ol_Map_ | null): void;
 
   /**
    * @param {Object} values a key/value list with key = property value, value = title shown in the popup, default search values in the sources
    */
-  setValues(values: { [key: string]: any }): void;
+  setValues(options?: { values?: string[] | Record<string, string>; sort?: boolean }): void;
 }

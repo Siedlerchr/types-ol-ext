@@ -1,14 +1,14 @@
-import type MultiLineString from 'ol/geom/MultiLineString'
-import type { Geometry } from 'ol/geom'
+import type MultiLineString from 'ol/geom/MultiLineString.js'
+import type { Geometry } from 'ol/geom.js'
 
 export interface Options {
   /** interval beetween lines */
   interval: number;
   /** hatch angle in radian, default PI/2 */
-  angle: number;
+  angle?: number;
 }
 
-declare module 'ol/geom/MultiPolygon' {
+declare module 'ol/geom/MultiPolygon.js' {
   export default interface MultiPolygon {
     /**
      * Calculate a MultiPolyline to fill a Polygon with a scribble effect that appears hand-made
@@ -21,7 +21,7 @@ declare module 'ol/geom/MultiPolygon' {
   }
 }
 
-declare module 'ol/geom/Polygon' {
+declare module 'ol/geom/Polygon.js' {
   export default interface Polygon {
     /**
      * Calculate a MultiPolyline to fill a Polygon with a scribble effect that appears hand-made
@@ -40,7 +40,4 @@ declare module 'ol/geom/Polygon' {
  *  @param {Number} options.angle hatch angle in radian, default PI/2
  * @return {Geometry} the resulting MultiLineString geometry or initial geometry
  */
-export default function ol_geom_scribbleFill(geom: Geometry, options?: {
-  interval?: number;
-  angle?: number;
-}): Geometry
+export default function ol_geom_scribbleFill(geom: Geometry, options: Options): Geometry | null

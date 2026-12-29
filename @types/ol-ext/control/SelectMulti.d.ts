@@ -1,12 +1,12 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Vector as VectorSource } from 'ol/source'
-import type { Options as SelectOptions } from './SelectBase'
-import SelectBase from './SelectBase'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Vector as VectorSource } from 'ol/source.js'
+import type { Options as SelectOptions } from './SelectBase.js'
+import SelectBase from './SelectBase.js'
 
 export interface Options extends SelectOptions {
   className?: string;
   source?: VectorSource | VectorSource[];
-  controls?: SelectBase[];
+  controls: SelectBase[];
 }
 
 /**
@@ -26,13 +26,13 @@ export default class SelectMulti extends SelectBase {
    *  @param {Vector | Array<Vector>} options.source the source to search in
    *  @param {Array<contrSelectBase>} options.controls an array of controls
    */
-  constructor(options?: Options);
+  constructor(options: Options);
 
   /**
    * Set the map instance the control associated with.
    * @param {_ol_Map_} map The map instance.
    */
-  setMap(map: _ol_Map_): void;
+  setMap(map: _ol_Map_ | null): void;
 
   /** Add a new control
    * @param {contrSelectBase} c

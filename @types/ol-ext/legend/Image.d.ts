@@ -1,8 +1,8 @@
-import ol_Object from 'ol/Object'
-import type { Size } from 'ol/size'
+import ol_Object from 'ol/Object.js'
+import type { Size } from 'ol/size.js'
 
 export interface Options {
-  url: string,
+  url?: string,
   title?: string
   img?: HTMLImageElement | HTMLCanvasElement
   src?: string;

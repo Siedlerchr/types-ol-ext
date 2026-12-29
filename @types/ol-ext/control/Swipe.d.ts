@@ -1,8 +1,13 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type { Layer } from 'ol/layer'
-import type { Extent } from 'ol/extent'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type { Layer } from 'ol/layer.js'
+import type { Extent } from 'ol/extent.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
+import type { Size } from 'ol/size.js'
+import type { Pixel } from 'ol/pixel.js'
 
 export interface Options extends ControlOptions {
   layers?: Layer | Layer[];
@@ -10,6 +15,12 @@ export interface Options extends ControlOptions {
   className?: string;
   position?: number;
   orientation?: 'vertical' | 'horizontal';
+}
+
+export interface SwipeMovingEvent extends BaseEvent {
+  type: 'moving';
+  size: Size;
+  position: Pixel;
 }
 
 /**
@@ -30,25 +41,34 @@ export default class Swipe extends ol_control_Control {
    */
   constructor(options?: Options);
 
+  layers: Array<{ layer: Layer; right?: boolean }>;
+
   /**
    * Set the map instance the control associated with.
    * @param {_ol_Map_} map The map instance.
    */
-  setMap(map: _ol_Map_): void;
+  setMap(map: _ol_Map_ | null): void;
 
   /** Add a layer to clip
    *  @param {layer|Array<layer>} layer to clip
    *  @param right: add layer in the right part of the map, default left.
    */
-  addLayer(layer: Layer | Layer[], right: boolean): void;
+  addLayer(layer: Layer | Layer[], right?: boolean): void;
 
   /** Remove a layer to clip
    *  @param {layer|Array<layer>} layer to clip
    */
   removeLayer(layer: Layer | Layer[]): void;
 
+  /** Remove all clipped layers. */
+  removeLayers(): void;
+
   /** Get visible rectangle
    * @returns {Extent}
    */
   getRectangle(): Extent;
+
+  on: ol_control_Control['on'] & OnSignature<'moving', SwipeMovingEvent, EventsKey>;
+  once: ol_control_Control['once'] & OnSignature<'moving', SwipeMovingEvent, EventsKey>;
+  un: ol_control_Control['un'] & OnSignature<'moving', SwipeMovingEvent, void>;
 }

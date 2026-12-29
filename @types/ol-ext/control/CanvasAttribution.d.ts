@@ -1,7 +1,7 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as AttributionOptions } from 'ol/control/Attribution'
-import Attribution from 'ol/control/Attribution'
-import type { Style } from 'ol/style'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as AttributionOptions } from 'ol/control/Attribution.js'
+import Attribution from 'ol/control/Attribution.js'
+import type { Style } from 'ol/style.js'
 
 export interface Options extends AttributionOptions {
   style?: Style;
@@ -43,5 +43,5 @@ export default class CanvasAttribution extends Attribution {
    * @param {Map} map Map.
    * @api stable
    */
-  setMap(map: _ol_Map_): void;
+  setMap(map: _ol_Map_ | null): void;
 }

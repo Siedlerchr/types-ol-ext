@@ -1,7 +1,6 @@
-import { Map as _ol_Map_ } from 'ol'
-import type { Layer } from 'ol/layer'
-import type { Options } from './LayerSwitcher'
-import LayerSwitcher from './LayerSwitcher'
+import type Layer from 'ol/layer/Base.js'
+import type { Options } from './LayerSwitcher.js'
+import LayerSwitcher from './LayerSwitcher.js'
 
 /**
  * OpenLayers Layer Switcher Contr

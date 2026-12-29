@@ -1,12 +1,12 @@
-import { Pointer } from 'ol/interaction'
-import type MapBrowserEvent from 'ol/MapBrowserEvent'
-import type { Color } from 'ol/color'
-import type { Pixel } from 'ol/pixel'
-import type { Map as _ol_Map_ } from 'ol'
+import { Pointer } from 'ol/interaction.js'
+import type MapBrowserEvent from 'ol/MapBrowserEvent.js'
+import type { Color } from 'ol/color.js'
+import type { Pixel } from 'ol/pixel.js'
+import type { Map as _ol_Map_ } from 'ol/index.js'
 
 export interface Options {
-  color?: Color;
-  fill?: Color;
+  color?: Color | string;
+  fill?: Color | string;
   radius?: number;
 }
 
@@ -26,7 +26,7 @@ export default class Flashlight extends Pointer {
 
   /** Set the map > start postcompose
    */
-  setMap(map: _ol_Map_): void;
+  setMap(map: _ol_Map_ | null): void;
 
   /** Set flashlight radius
    *  @param {number} radius
@@ -38,13 +38,11 @@ export default class Flashlight extends Pointer {
    *    - color {Color} light color, default transparent
    *    - fill {Color} fill color, default rgba(0,0,0,0.8)
    */
-  setColor(options?: {
-    color?: Color;
-    fill?: Color;
+  setColor(options: {
+    color?: Color | string;
+    fill?: Color | string;
   }): void;
 
-  /** Set position of the flashlight
-   *  @param {Pixel|MapBrowserEvent<UIEvent>}
-   */
-  setPosition(e: Pixel | MapBrowserEvent<UIEvent>): void;
+  /** Set the flashlight position, or pass false to hide it. */
+  setPosition(e: Pixel | MapBrowserEvent | false): void;
 }

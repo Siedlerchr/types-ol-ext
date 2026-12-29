@@ -1,11 +1,11 @@
-import { Interaction } from 'ol/interaction'
-import type { Condition as EventsConditionType } from 'ol/events/condition'
-import type { Map as _ol_Map_ } from 'ol'
-import BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { ObjectEvent } from 'ol/Object'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { Types } from 'ol/ObjectEventType'
+import { Interaction } from 'ol/interaction.js'
+import type { Condition as EventsConditionType } from 'ol/events/condition.js'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 type CurrentMapOnSignature<Return> = OnSignature<EventTypes, Event, Return> &
   OnSignature<Types | 'change' | 'change:active' | 'error' | 'propertychange', ObjectEvent, Return> &
@@ -19,7 +19,7 @@ export interface KeyEvent {
 }
 
 export interface Options {
-  conditon?: EventsConditionType;
+  condition?: EventsConditionType;
   onKeyDown?: (e: KeyEvent) => void;
   onKeyPress?: (e: KeyEvent) => void;
   onKeyUp?: (e: KeyEvent) => void;
@@ -50,7 +50,7 @@ export default class CurrentMap extends Interaction {
   /** Get the current map
    * @return {ol.Map}
    */
-  getCurrentMap(): any;
+  getCurrentMap(): _ol_Map_ | undefined;
 
   /** Set the current map
    * @param {ol.Map} map
@@ -64,11 +64,7 @@ export default class CurrentMap extends Interaction {
   un: CurrentMapOnSignature<void>
 }
 
-export class FocusEvent extends BaseEvent {
-  constructor(
-    type: 'focus',
-    map: _ol_Map_
-  );
-
-  map: _ol_Map_
+export interface FocusEvent extends BaseEvent {
+  type: 'focus';
+  map: _ol_Map_;
 }

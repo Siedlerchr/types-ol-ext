@@ -1,5 +1,5 @@
-import type { Options as CheckBoxOptions } from './Checkbox'
-import CheckBox from './Checkbox'
+import type { Options as CheckBoxOptions } from './Checkbox.js'
+import CheckBox from './Checkbox.js'
 
 export interface Options extends CheckBoxOptions {
   className?: string;
@@ -7,7 +7,7 @@ export interface Options extends CheckBoxOptions {
   parent?: Element;
 }
 
-/** Switch input
+/** Radio input
  * @constructor
  * @extends {ol_ext_input_Checkbox}
  * @fires check

@@ -1,5 +1,5 @@
-import type { Options } from './GeoJSONX'
-import GeoJSONX from './GeoJSONX'
+import type { Options } from './GeoJSONX.js'
+import GeoJSONX from './GeoJSONX.js'
 
 /** Feature format for reading and writing data in the GeoJSONP format,
  * using Polyline Algorithm to encode geometry.

@@ -1,6 +1,7 @@
-import Base from './Base'
+import Base from './Base.js'
+import type { Options as BaseOptions } from './Base.js'
 
-export type FilterPointillismOptions = {
+export type FilterPointillismOptions = BaseOptions & {
   /**
    * saturation, default 2
    */
