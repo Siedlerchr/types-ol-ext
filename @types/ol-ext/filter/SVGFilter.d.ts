@@ -1,5 +1,5 @@
-import Base from './Base'
-import type SVGDefinition from '../util/SVGFilter'
+import Base from './Base.js'
+import type SVGDefinition from '../util/SVGFilter.js'
 
 /** Add a canvas Context2D SVG filter to a layer
  * @see https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/filter

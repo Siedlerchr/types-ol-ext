@@ -1,13 +1,13 @@
-import type { ProjectionLike } from 'ol/proj'
-import { Interaction } from 'ol/interaction'
-import type FeatureFormat from 'ol/format/Feature'
-import type { Map as _ol_Map_ } from 'ol'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { ObjectEvent } from 'ol/Object'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { Types } from 'ol/ObjectEventType'
-import type Feature from 'ol/Feature'
+import type { ProjectionLike } from 'ol/proj.js'
+import { Interaction } from 'ol/interaction.js'
+import type FeatureFormat from 'ol/format/Feature.js'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type Feature from 'ol/Feature.js'
 
 type DropFileOnSignature<Return> = OnSignature<EventTypes, Event, Return> &
   OnSignature<Types | 'change' | 'change:active' | 'error' | 'propertychange', ObjectEvent, Return> &

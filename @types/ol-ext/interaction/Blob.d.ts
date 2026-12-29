@@ -1,5 +1,5 @@
-import type { Options as ClipOptions } from './Clip'
-import Clip from './Clip'
+import type { Options as ClipOptions } from './Clip.js'
+import Clip from './Clip.js'
 
 export interface Options extends ClipOptions {
   stiffness?: number;

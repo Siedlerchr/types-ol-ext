@@ -1,5 +1,5 @@
-import type { FeatureAnimationEvent } from './FeatureAnimation'
-import FeatureAnimation from './FeatureAnimation'
+import type { FeatureAnimationEvent } from './FeatureAnimation.js'
+import FeatureAnimation from './FeatureAnimation.js'
 
 /** Do nothing
  * @constructor

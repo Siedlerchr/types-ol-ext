@@ -1,7 +1,7 @@
-import type { Image, Fill } from 'ol/style'
-import { Stroke } from 'ol/style'
-import type { Options as StrokeOptions } from 'ol/style/Stroke'
-import type { ColorLike } from 'ol/colorlike'
+import type { Image, Fill } from 'ol/style.js'
+import { Stroke } from 'ol/style.js'
+import type { Options as StrokeOptions } from 'ol/style/Stroke.js'
+import type { ColorLike } from 'ol/colorlike.js'
 
 export interface Options extends Omit<StrokeOptions, 'offset'> {
   image?: Image;

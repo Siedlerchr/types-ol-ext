@@ -1,5 +1,5 @@
-import type { Options as BaseOptions } from './Base'
-import Base from './Base'
+import type { Options as BaseOptions } from './Base.js'
+import Base from './Base.js'
 
 export interface Options extends BaseOptions {
   src?: string;

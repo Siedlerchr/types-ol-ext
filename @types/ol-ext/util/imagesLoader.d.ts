@@ -1,6 +1,6 @@
-import type { Color } from 'ol/color'
-import type { Size } from 'ol/size'
-import type { LoadFunction } from 'ol/Tile'
+import type { Color } from 'ol/color.js'
+import type { Size } from 'ol/size.js'
+import type { LoadFunction } from 'ol/Tile.js'
 
 /** Create a tile loader that calls setPixel for each RGBA pixel. */
 export function pixelTransform(setPixel: (pixels: Uint8ClampedArray, index: number, size: Size) => void): LoadFunction

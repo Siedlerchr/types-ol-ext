@@ -1,7 +1,7 @@
-import type { Image, Icon } from 'ol/style'
-import { Fill } from 'ol/style'
-import type { Color } from 'ol/color'
-import type { ColorLike } from 'ol/colorlike'
+import type { Image, Icon } from 'ol/style.js'
+import { Fill } from 'ol/style.js'
+import type { Color } from 'ol/color.js'
+import type { ColorLike } from 'ol/colorlike.js'
 
 export interface FillPatternOptions {
   size?: number;

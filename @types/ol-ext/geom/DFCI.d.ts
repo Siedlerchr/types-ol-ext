@@ -1,5 +1,5 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { ProjectionLike } from 'ol/proj'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { ProjectionLike } from 'ol/proj.js'
 
 /** Convert coordinate to French DFCI grid
  * @param {Coordinate} coord

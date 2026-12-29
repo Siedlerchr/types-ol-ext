@@ -1,4 +1,4 @@
-import type { Coordinate } from 'ol/coordinate'
+import type { Coordinate } from 'ol/coordinate.js'
 
 export interface Options {
   size?: number;

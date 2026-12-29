@@ -1,5 +1,5 @@
-import type { Fill } from 'ol/style'
-import { RegularShape } from 'ol/style'
+import type { Fill } from 'ol/style.js'
+import { RegularShape } from 'ol/style.js'
 
 export interface Options {
   fill?: Fill;

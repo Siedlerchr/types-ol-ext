@@ -1,15 +1,15 @@
-import type ol_Collection from 'ol/Collection'
-import type { Style, Text } from 'ol/style'
-import type { StyleFunction, StyleLike } from 'ol/style/Style'
-import type { Size } from 'ol/size'
-import type Layer from 'ol/layer/Base'
-import type ol_legend_Image from './Image'
-import type ol_legend_Item from './Item'
-import type { olLegendItemOptions } from './Item'
-import BaseObject from 'ol/Object';
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type ol_Collection from 'ol/Collection.js'
+import type { Style, Text } from 'ol/style.js'
+import type { StyleFunction, StyleLike } from 'ol/style/Style.js'
+import type { Size } from 'ol/size.js'
+import type Layer from 'ol/layer/Base.js'
+import type ol_legend_Image from './Image.js'
+import type ol_legend_Item from './Item.js'
+import type { olLegendItemOptions } from './Item.js'
+import BaseObject from 'ol/Object.js';
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export type LegendEntry = ol_legend_Item | ol_legend_Image | ol_legend_Legend
 export type LegendEntryOptions = olLegendItemOptions | LegendEntry

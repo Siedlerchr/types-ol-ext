@@ -1,8 +1,8 @@
-import type Feature from 'ol/Feature'
-import type { FeatureLike } from 'ol/Feature'
-import { Vector as VectorSource } from 'ol/source'
-import type { Options as VectorOptions } from 'ol/source/Vector'
-import type { Style, Fill, Stroke } from 'ol/style'
+import type Feature from 'ol/Feature.js'
+import type { FeatureLike } from 'ol/Feature.js'
+import { Vector as VectorSource } from 'ol/source.js'
+import type { Options as VectorOptions } from 'ol/source/Vector.js'
+import type { Style, Fill, Stroke } from 'ol/style.js'
 
 export interface Options extends Omit<VectorOptions<Feature>, 'url' | 'loader'> {
   url?: string;

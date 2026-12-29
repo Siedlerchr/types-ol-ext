@@ -1,7 +1,7 @@
-import type SVGFilter from '../util/SVGFilter'
-import type { Pixel } from 'ol/pixel'
-import Base from './Base'
-import type { Options as BaseOptions } from './Base'
+import type SVGFilter from '../util/SVGFilter.js'
+import type { Pixel } from 'ol/pixel.js'
+import Base from './Base.js'
+import type { Options as BaseOptions } from './Base.js'
 
 export interface CanvasFilterOptions extends BaseOptions {
   /**

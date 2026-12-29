@@ -1,6 +1,6 @@
-import type BaseLayer from 'ol/layer/Base'
-import Base from './Base'
-import type { Options as BaseOptions } from './Base'
+import type BaseLayer from 'ol/layer/Base.js'
+import Base from './Base.js'
+import type { Options as BaseOptions } from './Base.js'
 
 export interface Options extends BaseOptions {
   blend?: string;

@@ -1,7 +1,7 @@
-import type Feature from 'ol/Feature'
-import type { LineString } from 'ol/geom'
-import type { FeatureAnimationEvent, Options as FeatureAnimationOptions } from './FeatureAnimation'
-import FeatureAnimation from './FeatureAnimation'
+import type Feature from 'ol/Feature.js'
+import type { LineString } from 'ol/geom.js'
+import type { FeatureAnimationEvent, Options as FeatureAnimationOptions } from './FeatureAnimation.js'
+import FeatureAnimation from './FeatureAnimation.js'
 
 /** Options for animating a feature along a line. */
 export interface Options extends FeatureAnimationOptions {

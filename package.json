@@ -1,6 +1,6 @@
 {
   "name": "@siedlerchr/types-ol-ext",
-  "version": "3.6.8",
+  "version": "4.0.0",
   "description": "Type definitions for ol-ext",
   "main": "",
   "types": "index.d.ts",
@@ -11,7 +11,7 @@
     "replace-examples": "node tools/example-migration/replaceExampleHtmlJsTags.js",
     "copy-examples": "node tools/example-migration/copyExampleBackupJsToTs.js",
     "build-examples": "webpack -c tools/example-migration/webpack.config.js --progress --color",
-    "prepare-npm": "rm -rf ./npm && cp -r @types/ol-ext ./npm && cp package.json ./npm/ && cp README.md ./npm/ && cp LICENSE ./npm/",
+    "prepare-npm": "rm -rf ./npm && cp -r @types/ol-ext ./npm && cp package.json ./npm/ && cp README.md ./npm/ && cp LICENSE ./npm/ && npm --prefix ./npm pkg set type=module",
     "serve-examples": "node tools/example-migration/serveExamples.js"
   },
   "repository": {
@@ -43,7 +43,6 @@
     "@types/arcgis-rest-api": "^10.4.8",
     "@types/d3-contour": "^3.0.6",
     "@types/fs-extra": "^11.0.4",
-    "@types/geojson": "^7946.0.16",
     "@types/jquery": "^3.5.34",
     "@types/topojson-specification": "^1.0.5",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
@@ -72,5 +71,8 @@
     "typescript": "^5.9.3",
     "webpack": "^5.112.2",
     "webpack-cli": "^5.1.4"
+  },
+  "dependencies": {
+    "@types/geojson": "^7946.0.16"
   }
 }

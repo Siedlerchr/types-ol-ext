@@ -1,6 +1,6 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as PrintOptions } from './PrintDialog'
-import PrintDialog from './PrintDialog'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as PrintOptions } from './PrintDialog.js'
+import PrintDialog from './PrintDialog.js'
 
 /** Print control to get an image of the map
  * @constructor

@@ -1,8 +1,8 @@
-import type { ProjectionLike } from 'ol/proj'
-import type { Coordinate } from 'ol/coordinate'
-import type Geolocation from 'ol/Geolocation'
-import type { Options as SearchOptions } from './Search'
-import Search from './Search'
+import type { ProjectionLike } from 'ol/proj.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Geolocation from 'ol/Geolocation.js'
+import type { Options as SearchOptions } from './Search.js'
+import Search from './Search.js'
 
 export interface CoordinateResult {
   gps: Coordinate;

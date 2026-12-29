@@ -1,7 +1,7 @@
-import type Control from 'ol/control/Control'
-import type { Map } from 'ol'
-import type { Options } from './LayerSwitcher'
-import LayerSwitcher from './LayerSwitcher'
+import type Control from 'ol/control/Control.js'
+import type { Map } from 'ol/index.js'
+import type { Options } from './LayerSwitcher.js'
+import LayerSwitcher from './LayerSwitcher.js'
 
 /** LayerShop a layer switcher with special controls to handle operation on layers.
  * @fires select

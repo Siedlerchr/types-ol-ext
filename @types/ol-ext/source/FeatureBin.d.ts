@@ -1,9 +1,9 @@
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import type { Geometry } from 'ol/geom'
-import type VectorSource from 'ol/source/Vector'
-import BinBase from './BinBase'
-import type { Options as BinBaseOptions } from './BinBase'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import type { Geometry } from 'ol/geom.js'
+import type VectorSource from 'ol/source/Vector.js'
+import BinBase from './BinBase.js'
+import type { Options as BinBaseOptions } from './BinBase.js'
 
 export interface Options extends BinBaseOptions {
   binSource?: VectorSource;

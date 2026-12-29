@@ -1,5 +1,5 @@
-import { Interaction } from 'ol/interaction'
-import type { Layer } from 'ol/layer'
+import { Interaction } from 'ol/interaction.js'
+import type { Layer } from 'ol/layer.js'
 
 export interface Options {
   layer: Layer

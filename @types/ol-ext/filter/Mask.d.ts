@@ -1,8 +1,8 @@
-import type Feature from 'ol/Feature'
-import type { Fill } from 'ol/style'
-import type { ColorLike } from 'ol/colorlike'
-import Base from './Base'
-import type { Options as BaseOptions } from './Base'
+import type Feature from 'ol/Feature.js'
+import type { Fill } from 'ol/style.js'
+import type { ColorLike } from 'ol/colorlike.js'
+import Base from './Base.js'
+import type { Options as BaseOptions } from './Base.js'
 
 export interface Options extends BaseOptions {
   feature?: Feature;

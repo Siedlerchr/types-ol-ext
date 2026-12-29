@@ -1,8 +1,8 @@
-import type Feature from 'ol/Feature'
-import { Style } from 'ol/style'
-import type { ColorLike } from 'ol/colorlike'
-import type { Size } from 'ol/size'
-import type { Options as StyleOptions } from 'ol/style/Style'
+import type Feature from 'ol/Feature.js'
+import { Style } from 'ol/style.js'
+import type { ColorLike } from 'ol/colorlike.js'
+import type { Size } from 'ol/size.js'
+import type { Options as StyleOptions } from 'ol/style/Style.js'
 
 export interface Options extends Pick<StyleOptions, 'stroke' | 'text' | 'zIndex' | 'geometry'> {
   visible?: boolean;

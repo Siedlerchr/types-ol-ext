@@ -1,6 +1,6 @@
-import Base from './Base'
-import type { Options as BaseOptions } from './Base'
-import type { Color } from 'ol/color'
+import Base from './Base.js'
+import type { Options as BaseOptions } from './Base.js'
+import type { Color } from 'ol/color.js'
 
 export interface Options extends BaseOptions {
   channel?: 'r' | 'g' | 'b';

@@ -1,9 +1,9 @@
-import type Feature from 'ol/Feature'
-import type { FeatureLike } from 'ol/Feature'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
-import type VectorSource from 'ol/source/Vector'
+import type Feature from 'ol/Feature.js'
+import type { FeatureLike } from 'ol/Feature.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
+import type VectorSource from 'ol/source/Vector.js'
 
 /** Event dispatched immediately before or after clearing a vector source. */
 export interface VectorClearEvent extends BaseEvent {

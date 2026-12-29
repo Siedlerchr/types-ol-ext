@@ -1,11 +1,11 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { EventsKey } from 'ol/events'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { SearchEvent } from './Search'
-import type { Options as SearchJSONOptions } from './SearchJSON'
-import SearchJSON from './SearchJSON'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { EventsKey } from 'ol/events.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { SearchEvent } from './Search.js'
+import type { Options as SearchJSONOptions } from './SearchJSON.js'
+import SearchJSON from './SearchJSON.js'
 
 /** A place returned by the Nominatim search service. */
 export interface NominatimResult {

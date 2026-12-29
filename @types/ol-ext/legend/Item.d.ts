@@ -1,8 +1,8 @@
-import type Feature from 'ol/Feature'
-import type { StyleLike } from 'ol/style/Style'
-import type { Size } from 'ol/size'
-import type { Text } from 'ol/style'
-import BaseObject from 'ol/Object'
+import type Feature from 'ol/Feature.js'
+import type { StyleLike } from 'ol/style/Style.js'
+import type { Size } from 'ol/size.js'
+import type { Text } from 'ol/style.js'
+import BaseObject from 'ol/Object.js'
 
 /**
  * ol/legend/Item options

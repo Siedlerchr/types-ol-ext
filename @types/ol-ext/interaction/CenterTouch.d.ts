@@ -1,8 +1,8 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Coordinate } from 'ol/coordinate'
-import type { Style } from 'ol/style'
-import type MapBrowserEvent from 'ol/MapBrowserEvent'
-import { Interaction } from 'ol/interaction'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Style } from 'ol/style.js'
+import type MapBrowserEvent from 'ol/MapBrowserEvent.js'
+import { Interaction } from 'ol/interaction.js'
 
 /** User actions that change the state of the map. Some are similar to controls,
  * but are not associated with a DOM element.

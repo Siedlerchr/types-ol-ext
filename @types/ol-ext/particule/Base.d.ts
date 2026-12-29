@@ -1,6 +1,6 @@
-import type { Overlay } from 'ol'
-import ol_Object from 'ol/Object'
-import type { Pixel } from 'ol/pixel'
+import type { Overlay } from 'ol/index.js'
+import ol_Object from 'ol/Object.js'
+import type { Pixel } from 'ol/pixel.js'
 
 export interface Options {
   overlay?: Overlay;

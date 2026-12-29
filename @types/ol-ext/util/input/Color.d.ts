@@ -1,11 +1,11 @@
-import type { Color as OlColor } from 'ol/color'
-import type BaseEvent from 'ol/events/Event'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { Types } from 'ol/ObjectEventType'
-import type { ObjectEvent } from 'ol/Object'
-import type { EventsKey } from 'ol/events'
-import PopupBase from './PopupBase'
-import type { Options as PopupBaseOptions } from './PopupBase'
+import type { Color as OlColor } from 'ol/color.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { EventsKey } from 'ol/events.js'
+import PopupBase from './PopupBase.js'
+import type { Options as PopupBaseOptions } from './PopupBase.js'
 
 type ColorOnSignature<Return> = OnSignature<EventTypes, Event, Return> &
   OnSignature<Types | 'change' | 'change' | 'error' | 'propertychange', ObjectEvent, Return> &

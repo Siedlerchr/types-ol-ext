@@ -1,9 +1,9 @@
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
-import type { Coordinate } from 'ol/coordinate'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
+import type { Coordinate } from 'ol/coordinate.js'
 
 export interface Options extends ControlOptions {
   className?: string;

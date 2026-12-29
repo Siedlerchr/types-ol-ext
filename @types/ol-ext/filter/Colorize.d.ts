@@ -1,6 +1,6 @@
-import type { Color } from 'ol/color'
-import Base from './Base'
-import type { Options as BaseOptions } from './Base'
+import type { Color } from 'ol/color.js'
+import Base from './Base.js'
+import type { Options as BaseOptions } from './Base.js'
 
 /** @typedef {Object} FilterColorizeOptions
  *  @property {Color} color style to fill with

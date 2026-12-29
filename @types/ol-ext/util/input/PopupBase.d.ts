@@ -1,10 +1,10 @@
-import type { ColorLike } from 'ol/colorlike'
-import type { Color } from 'ol/color'
-import type { Options as BaseOptions } from './Base'
-import Base from './Base'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type { ColorLike } from 'ol/colorlike.js'
+import type { Color } from 'ol/color.js'
+import type { Options as BaseOptions } from './Base.js'
+import Base from './Base.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export interface PopupVisibilityEvent extends BaseEvent {
   type: 'collapse' | 'change:visible';

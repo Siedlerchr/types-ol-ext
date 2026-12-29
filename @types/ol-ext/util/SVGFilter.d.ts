@@ -1,6 +1,6 @@
-import BaseObject from 'ol/Object'
-import type ol_ext_SVGOperation from './SVGOperation'
-import type { OperationAttributes } from './SVGOperation'
+import BaseObject from 'ol/Object.js'
+import type ol_ext_SVGOperation from './SVGOperation.js'
+import type { OperationAttributes } from './SVGOperation.js'
 
 /** A filter operation instance, descriptor, or primitive tag name. */
 export type Operation = ol_ext_SVGOperation | OperationAttributes | string

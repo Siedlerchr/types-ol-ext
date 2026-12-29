@@ -1,8 +1,8 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Style } from 'ol/style'
-import type { Options as ControlOptions } from 'ol/control/Control'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Style } from 'ol/style.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
 
-import CanvasBase from './CanvasBase'
+import CanvasBase from './CanvasBase.js'
 
 export interface Options extends ControlOptions {
   style?: Style | Style[];

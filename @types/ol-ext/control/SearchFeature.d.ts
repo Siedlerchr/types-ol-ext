@@ -1,8 +1,8 @@
-import type Feature from 'ol/Feature'
-import type VectorSource from 'ol/source/Vector'
-import type { EventsKey } from 'ol/events'
-import type { Options as SearchOptions, SearchOnSignature } from './Search'
-import Search from './Search'
+import type Feature from 'ol/Feature.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type { EventsKey } from 'ol/events.js'
+import type { Options as SearchOptions, SearchOnSignature } from './Search.js'
+import Search from './Search.js'
 
 export interface Options extends SearchOptions<Feature> {
   className?: string;
@@ -47,7 +47,7 @@ export default class SearchFeature extends Search<Feature> {
   /** Return the title of a feature. */
   getTitle(feature: Feature): string;
   /** Select a feature from the search results. */
-  select(feature: Feature, reverse?: boolean, coord?: import('ol/coordinate').Coordinate, options?: any): void;
+  select(feature: Feature, reverse?: boolean, coord?: import('ol/coordinate.js').Coordinate, options?: any): void;
   /** Get the feature search history. */
   getHistory(): Feature[];
   /** Search features by text. */

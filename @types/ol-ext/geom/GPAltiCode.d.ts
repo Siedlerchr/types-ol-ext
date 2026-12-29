@@ -1,7 +1,7 @@
-import type { ProjectionLike } from 'ol/proj'
-import type { Point, LineString } from 'ol/geom'
-import type { Coordinate } from 'ol/coordinate'
-import type { AjaxEvent } from '../util/Ajax'
+import type { ProjectionLike } from 'ol/proj.js'
+import type { Point, LineString } from 'ol/geom.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { AjaxEvent } from '../util/Ajax.js'
 
 export interface Options<Result = Point | LineString> {
   projection?: ProjectionLike;

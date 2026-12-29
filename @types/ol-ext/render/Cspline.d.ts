@@ -1,5 +1,5 @@
-import type { Coordinate } from 'ol/coordinate'
-import { Geometry } from 'ol/geom'
+import type { Coordinate } from 'ol/coordinate.js'
+import { Geometry } from 'ol/geom.js'
 
 export interface Options {
   tension?: number;
@@ -18,7 +18,7 @@ export interface Options {
  */
 export default function ol_coordinate_cspline(line: Coordinate[], options?: Options): Coordinate[]
 
-declare module 'ol/geom/Geometry' {
+declare module 'ol/geom/Geometry.js' {
   export default interface Geometry {
     /** Cache cspline calculation on a geometry
      * @param {} options

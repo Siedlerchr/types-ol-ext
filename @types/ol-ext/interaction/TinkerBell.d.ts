@@ -1,7 +1,7 @@
-import { Pointer } from 'ol/interaction'
-import type { Color } from 'ol/color'
-import type { Map as _ol_Map_ } from 'ol'
-import type MapBrowserEvent from 'ol/MapBrowserEvent'
+import { Pointer } from 'ol/interaction.js'
+import type { Color } from 'ol/color.js'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type MapBrowserEvent from 'ol/MapBrowserEvent.js'
 
 export interface Options {
   color?: Color | string;

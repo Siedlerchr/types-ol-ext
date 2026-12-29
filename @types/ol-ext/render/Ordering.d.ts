@@ -1,4 +1,4 @@
-import type { FeatureLike } from 'ol/Feature'
+import type { FeatureLike } from 'ol/Feature.js'
 
 /** y-Ordering
  *  @return ordering function (f0,f1)

@@ -1,11 +1,11 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { GeolocationDrawOptions } from '../interaction/GeolocationDraw'
-import type GeolocationDraw from '../interaction/GeolocationDraw'
-import Toggle, { type ToggleOnSignature } from './Toggle'
-import type BaseEvent from 'ol/events/Event'
-import type { Coordinate } from 'ol/coordinate'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { GeolocationDrawOptions } from '../interaction/GeolocationDraw.js'
+import type GeolocationDraw from '../interaction/GeolocationDraw.js'
+import Toggle, { type ToggleOnSignature } from './Toggle.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export interface PositionEvent extends BaseEvent {
   type: 'position';

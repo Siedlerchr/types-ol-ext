@@ -1,9 +1,9 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { CoordinateFormat } from 'ol/coordinate'
-import type { ProjectionLike } from 'ol/proj'
-import type { Fill, Stroke, Style } from 'ol/style'
-import type { Options as CanvasOptions } from './CanvasBase'
-import CanvasBase from './CanvasBase'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { CoordinateFormat } from 'ol/coordinate.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import type { Fill, Stroke, Style } from 'ol/style.js'
+import type { Options as CanvasOptions } from './CanvasBase.js'
+import CanvasBase from './CanvasBase.js'
 
 export interface Options extends CanvasOptions {
   className?: string;

@@ -1,6 +1,6 @@
-import { Overlay } from 'ol'
-import type { Coordinate } from 'ol/coordinate'
-import type { Options as OverlayOptions, Positioning } from 'ol/Overlay'
+import { Overlay } from 'ol/index.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Options as OverlayOptions, Positioning } from 'ol/Overlay.js'
 
 /** Openlayers Overlay.
  * An element to be displayed over the map and attached to a single map location.

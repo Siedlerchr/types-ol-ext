@@ -1,12 +1,12 @@
-import type { Collection, Feature } from 'ol'
-import Control from 'ol/control/Control'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import type VectorSource from 'ol/source/Vector'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
+import type { Collection, Feature } from 'ol/index.js'
+import Control from 'ol/control/Control.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 export interface FeatureListRowEvent extends BaseEvent {
   type: 'select' | 'dblclick';

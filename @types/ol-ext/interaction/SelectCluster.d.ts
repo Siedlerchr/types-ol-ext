@@ -1,12 +1,12 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type Feature from 'ol/Feature'
-import type VectorLayer from 'ol/layer/Vector'
-import type { StyleLike } from 'ol/style/Style'
-import { Select } from 'ol/interaction'
-import type { Extent } from 'ol/extent'
-import type { Options as SelectOptions, SelectEvent } from 'ol/interaction/Select'
-import type VectorSource from 'ol/source/Vector'
-import type { Geometry } from 'ol/geom'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type Feature from 'ol/Feature.js'
+import type VectorLayer from 'ol/layer/Vector.js'
+import type { StyleLike } from 'ol/style/Style.js'
+import { Select } from 'ol/interaction.js'
+import type { Extent } from 'ol/extent.js'
+import type { Options as SelectOptions, SelectEvent } from 'ol/interaction/Select.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type { Geometry } from 'ol/geom.js'
 
 /** Selection options and cluster expansion settings. */
 export interface Options extends SelectOptions {

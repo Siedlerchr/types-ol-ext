@@ -1,6 +1,6 @@
-import type { Feature } from 'ol'
-import { Object } from 'ol'
-import type { ProjectionLike } from 'ol/proj'
+import type { Feature } from 'ol/index.js'
+import { Object } from 'ol/index.js'
+import type { ProjectionLike } from 'ol/proj.js'
 
 export interface Options {
   dataProjection?: ProjectionLike;

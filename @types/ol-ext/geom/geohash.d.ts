@@ -1,5 +1,5 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { Extent } from 'ol/extent'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Extent } from 'ol/extent.js'
 
 export interface GeoHash {
   n: string;

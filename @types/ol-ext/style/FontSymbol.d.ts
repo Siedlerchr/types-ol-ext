@@ -1,6 +1,6 @@
-import type _ol_ImageStyle from 'ol/style/Image'
-import type { Fill, Stroke } from 'ol/style'
-import { RegularShape } from 'ol/style'
+import type _ol_ImageStyle from 'ol/style/Image.js'
+import type { Fill, Stroke } from 'ol/style.js'
+import { RegularShape } from 'ol/style.js'
 
 export type Form =
   'none'

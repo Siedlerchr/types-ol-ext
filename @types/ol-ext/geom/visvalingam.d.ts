@@ -1,4 +1,4 @@
-import LineString from 'ol/geom/LineString'
+import LineString from 'ol/geom/LineString.js'
 
 export interface Options {
     area?: number;
@@ -8,7 +8,7 @@ export interface Options {
     keepEnds?: boolean;
 }
 
-declare module 'ol/geom/LineString' {
+declare module 'ol/geom/LineString.js' {
     /**
      * Visvalingam polyline simplification algorithm, adapted from http://bost.ocks.org/mike/simplify/simplify.js
      * This uses the [Visvalingam–Whyatt](https://en.wikipedia.org/wiki/Visvalingam%E2%80%93Whyatt_algorithm) algorithm.

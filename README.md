@@ -15,3 +15,6 @@ npm i -D @types/ol-ext@npm:@siedlerchr/types-ol-ext
 # Yarn
 yarn add -D @types/ol-ext@npm:@siedlerchr/types-ol-ext
 ```
+
+With TypeScript's `NodeNext` resolution, include the `.js` extension in
+ES module imports, for example `import Contour from 'ol-ext/source/Contour.js'`.

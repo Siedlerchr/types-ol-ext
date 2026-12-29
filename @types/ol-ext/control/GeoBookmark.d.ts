@@ -1,11 +1,11 @@
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type { Coordinate } from 'ol/coordinate'
-import type { EventsKey } from 'ol/events'
-import type BaseEvent from 'ol/events/Event'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { EventsKey } from 'ol/events.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
 
 export type GeoBookmarkOnSignature<Return> = OnSignature<EventTypes, BaseEvent, Return> &
   OnSignature<Types | 'change' | 'error' | 'propertychange', ObjectEvent, Return> &

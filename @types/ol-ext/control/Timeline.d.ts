@@ -1,11 +1,11 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type Feature from 'ol/Feature'
-import type { Vector as VectorSource } from 'ol/source'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type Feature from 'ol/Feature.js'
+import type { Vector as VectorSource } from 'ol/source.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export type position = 'start' | 'end' | 'middle';
 export type DateRounding = 'mn' | 'hour' | 'day' | 'month';

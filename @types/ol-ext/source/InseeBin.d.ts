@@ -1,9 +1,9 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { Extent } from 'ol/extent'
-import type { Polygon } from 'ol/geom'
-import type { ProjectionLike } from 'ol/proj'
-import BinBase from './BinBase'
-import type { Options as BinBaseOptions } from './BinBase'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Extent } from 'ol/extent.js'
+import type { Polygon } from 'ol/geom.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import BinBase from './BinBase.js'
+import type { Options as BinBaseOptions } from './BinBase.js'
 
 export interface Options extends BinBaseOptions {
   size?: number;

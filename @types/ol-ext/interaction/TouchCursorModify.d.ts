@@ -1,10 +1,10 @@
-import type { Collection, Feature, Map as _ol_Map_ } from 'ol'
-import type { Coordinate } from 'ol/coordinate'
-import type { InteractionOptions } from 'ol/interaction/Interaction'
-import type VectorSource from 'ol/source/Vector'
-import type { StyleLike } from 'ol/style/Style'
-import type ModifyFeature from './ModifyFeature'
-import TouchCursor from './TouchCursor'
+import type { Collection, Feature, Map as _ol_Map_ } from 'ol/index.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { InteractionOptions } from 'ol/interaction/Interaction.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type { StyleLike } from 'ol/style/Style.js'
+import type ModifyFeature from './ModifyFeature.js'
+import TouchCursor from './TouchCursor.js'
 
 export interface Options extends InteractionOptions {
   className?: string;

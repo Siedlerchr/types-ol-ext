@@ -1,5 +1,5 @@
-import type { Options as SearchOptions } from './SearchPhoton'
-import SearchPhoton from './SearchPhoton'
+import type { Options as SearchOptions } from './SearchPhoton.js'
+import SearchPhoton from './SearchPhoton.js'
 
 export interface Options extends SearchOptions {
   className?: string;

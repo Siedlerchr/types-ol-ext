@@ -1,6 +1,6 @@
-import ol_Object from 'ol/Object'
+import ol_Object from 'ol/Object.js'
 
-declare module 'ol/Map' {
+declare module 'ol/Map.js' {
   export default interface Map {
     /** Add a filter to a Map
      *  @param {filter}
@@ -19,7 +19,7 @@ declare module 'ol/Map' {
   }
 }
 
-declare module 'ol/layer/Base' {
+declare module 'ol/layer/Base.js' {
   export default interface BaseLayer {
     /** Add a filter to an ol.Layer
      *  @param {filter}

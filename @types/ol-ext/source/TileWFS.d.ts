@@ -1,12 +1,12 @@
-import type { EventsKey } from 'ol/events'
-import type BaseEvent from 'ol/events/Event'
-import type Feature from 'ol/Feature'
-import type { Geometry } from 'ol/geom'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { VectorSourceEvent } from 'ol/source/Vector'
-import VectorSource from 'ol/source/Vector'
+import type { EventsKey } from 'ol/events.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type Feature from 'ol/Feature.js'
+import type { Geometry } from 'ol/geom.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { VectorSourceEvent } from 'ol/source/Vector.js'
+import VectorSource from 'ol/source/Vector.js'
 
 type TileWFSOnSignature<Return> =
   OnSignature<EventTypes, Event, Return>

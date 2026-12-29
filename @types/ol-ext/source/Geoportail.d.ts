@@ -1,9 +1,9 @@
-import WMTS from 'ol/source/WMTS'
-import type { Options as SourceOptions } from 'ol/source/TileImage'
-import type { Coordinate } from 'ol/coordinate'
-import type Projection from 'ol/proj/Projection'
-import type { LoadFunction } from 'ol/Tile'
-import type { AjaxEvent } from '../util/Ajax'
+import WMTS from 'ol/source/WMTS.js'
+import type { Options as SourceOptions } from 'ol/source/TileImage.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Projection from 'ol/proj/Projection.js'
+import type { LoadFunction } from 'ol/Tile.js'
+import type { AjaxEvent } from '../util/Ajax.js'
 
 export interface Options extends SourceOptions {
   layer?: string;

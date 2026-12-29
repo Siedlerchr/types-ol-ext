@@ -1,10 +1,10 @@
-import type { Collection, Map as _ol_Map_ } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type BaseLayer from 'ol/layer/Base'
-import type LayerGroup from 'ol/layer/Group'
-import type { ProjectionLike } from 'ol/proj'
-import type { Style } from 'ol/style'
+import type { Collection, Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type BaseLayer from 'ol/layer/Base.js'
+import type LayerGroup from 'ol/layer/Group.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import type { Style } from 'ol/style.js'
 
 export interface Options extends ControlOptions {
   projection?: ProjectionLike;

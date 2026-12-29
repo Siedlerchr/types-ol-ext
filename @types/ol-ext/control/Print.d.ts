@@ -1,10 +1,10 @@
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 export interface PrintEvent extends BaseEvent {
   type: 'print'; pdf?: boolean; canvas: HTMLCanvasElement; image: string | null; imageType: string; quality: number;

@@ -1,4 +1,4 @@
-import { Object } from 'ol'
+import { Object } from 'ol/index.js'
 
 export interface Options {
   input?: Element;

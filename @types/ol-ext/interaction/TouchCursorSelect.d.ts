@@ -1,13 +1,13 @@
-import type { InteractionOptions } from 'ol/interaction/Interaction'
-import type { Coordinate } from 'ol/coordinate'
-import type { Map as _ol_Map_, Feature } from 'ol'
-import type { Layer } from 'ol/layer'
-import type { StyleLike } from 'ol/style/Style'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature, CombinedOnSignature } from 'ol/Observable'
-import type { TouchCursorOnSignature } from './TouchCursor'
-import TouchCursor from './TouchCursor'
+import type { InteractionOptions } from 'ol/interaction/Interaction.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Map as _ol_Map_, Feature } from 'ol/index.js'
+import type { Layer } from 'ol/layer.js'
+import type { StyleLike } from 'ol/style/Style.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature, CombinedOnSignature } from 'ol/Observable.js'
+import type { TouchCursorOnSignature } from './TouchCursor.js'
+import TouchCursor from './TouchCursor.js'
 
 export interface CursorSelectEvent extends BaseEvent {
   type: 'select';

@@ -1,11 +1,11 @@
-import { ImageCanvas } from 'ol/source'
-import type VectorSource from 'ol/source/Vector'
-import type Feature from 'ol/Feature'
-import type { Coordinate } from 'ol/coordinate'
-import type { Options as ImageCanvasOptions } from 'ol/source/ImageCanvas'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import { ImageCanvas } from 'ol/source.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type Feature from 'ol/Feature.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Options as ImageCanvasOptions } from 'ol/source/ImageCanvas.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export interface Options extends ImageCanvasOptions {
   source: VectorSource;

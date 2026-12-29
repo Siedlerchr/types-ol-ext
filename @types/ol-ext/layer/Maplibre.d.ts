@@ -1,6 +1,6 @@
-import type { Options as LayerOptions } from 'ol/layer/Layer'
-import Layer from 'ol/layer/Layer'
-import type Source from 'ol/source/Source'
+import type { Options as LayerOptions } from 'ol/layer/Layer.js'
+import Layer from 'ol/layer/Layer.js'
+import type Source from 'ol/source/Source.js'
 
 /** Options for the MapLibre-backed layer. */
 export interface Options<LayerSource extends Source = Source> extends LayerOptions<LayerSource> {

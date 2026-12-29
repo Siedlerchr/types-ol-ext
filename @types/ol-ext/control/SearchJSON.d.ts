@@ -1,8 +1,8 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { EventsKey } from 'ol/events'
-import type { SendOptions } from '../util/Ajax'
-import type { Options as SearchOptions, SearchOnSignature } from './Search'
-import Search from './Search'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { EventsKey } from 'ol/events.js'
+import type { SendOptions } from '../util/Ajax.js'
+import type { Options as SearchOptions, SearchOnSignature } from './Search.js'
+import Search from './Search.js'
 
 /** Request options accepted by the search AJAX helper. */
 export interface SearchRequestOptions extends SendOptions {

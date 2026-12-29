@@ -1,8 +1,8 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type Feature from 'ol/Feature'
-import type { Positioning } from 'ol/Overlay'
-import type { Options as PopupOptions } from './Popup'
-import Popup from './Popup'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type Feature from 'ol/Feature.js'
+import type { Positioning } from 'ol/Overlay.js'
+import type { Options as PopupOptions } from './Popup.js'
+import Popup from './Popup.js'
 
 /** Popup and formatting options for a map tooltip. */
 export interface Options extends PopupOptions {

@@ -1,7 +1,7 @@
-import type { Options as VectorSourceOptions } from 'ol/source/Vector'
-import VectorSource from 'ol/source/Vector'
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
+import type { Options as VectorSourceOptions } from 'ol/source/Vector.js'
+import VectorSource from 'ol/source/Vector.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
 
 export interface Options extends VectorSourceOptions<Feature> {
   time?: string | Date;

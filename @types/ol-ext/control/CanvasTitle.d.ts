@@ -1,6 +1,6 @@
-import type { Style } from 'ol/style'
-import type { Options as CanvasOptions } from './CanvasBase'
-import CanvasBase from './CanvasBase'
+import type { Style } from 'ol/style.js'
+import type { Options as CanvasOptions } from './CanvasBase.js'
+import CanvasBase from './CanvasBase.js'
 
 export interface Options extends CanvasOptions {
   title?: string;

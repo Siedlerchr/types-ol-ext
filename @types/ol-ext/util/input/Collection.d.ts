@@ -1,8 +1,8 @@
-import type ol_Collection from 'ol/Collection'
-import BaseObject from 'ol/Object'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type ol_Collection from 'ol/Collection.js'
+import BaseObject from 'ol/Object.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export interface Options<T> {
   target?: Element;

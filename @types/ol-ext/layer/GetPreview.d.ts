@@ -1,21 +1,21 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { ProjectionLike } from 'ol/proj'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { ProjectionLike } from 'ol/proj.js'
 
-declare module 'ol/source/Source' {
+declare module 'ol/source/Source.js' {
   export default interface Source {
 
     getPreview(lonlat?: Coordinate, resolution?: number): string;
   }
 }
 
-declare module 'ol/source/Tile' {
+declare module 'ol/source/Tile.js' {
   export default interface TileSource {
 
     getPreview(lonlat?: Coordinate, resolution?: number): string;
   }
 }
 
-declare module 'ol/source/TileWMS' {
+declare module 'ol/source/TileWMS.js' {
   export default interface TileWMS {
     /**
      * Return the tile image of the source.
@@ -27,7 +27,7 @@ declare module 'ol/source/TileWMS' {
     getPreview(lonlat?: Coordinate, resolution?: number): string;
   }
 }
-declare module 'ol/layer/Layer' {
+declare module 'ol/layer/Layer.js' {
   export default interface Layer {
     /**
      * Return a preview for the layer.
@@ -46,7 +46,7 @@ declare module 'ol/layer/Layer' {
  * @return {Array<String>} list of preview url
  * @api
  */
-declare module 'ol/layer/Group' {
+declare module 'ol/layer/Group.js' {
   export default interface LayerGroup {
 
     getPreview(lonlat?: Coordinate, resolution?: number): string[];

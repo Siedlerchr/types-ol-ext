@@ -1,7 +1,7 @@
-import { Pointer } from 'ol/interaction'
-import type MapBrowserEvent from 'ol/MapBrowserEvent'
-import type { Pixel } from 'ol/pixel'
-import type { Layer } from 'ol/layer'
+import { Pointer } from 'ol/interaction.js'
+import type MapBrowserEvent from 'ol/MapBrowserEvent.js'
+import type { Pixel } from 'ol/pixel.js'
+import type { Layer } from 'ol/layer.js'
 
 export interface Options {
   layer: Layer;

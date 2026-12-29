@@ -1,4 +1,4 @@
-import BaseObject from 'ol/Object'
+import BaseObject from 'ol/Object.js'
 
 /** Attributes and nested primitives for an SVG filter operation. */
 export interface OperationAttributes {

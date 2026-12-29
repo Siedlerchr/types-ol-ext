@@ -1,5 +1,5 @@
-import type Style from 'ol/style/Style'
-import type { StyleFunction } from 'ol/style/Style'
+import type Style from 'ol/style/Style.js'
+import type { StyleFunction } from 'ol/style/Style.js'
 
 export interface Options {
   /** Show road direction, optionally only below a maximum resolution. */

@@ -1,6 +1,6 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Coordinate } from 'ol/coordinate'
-import { Interaction } from 'ol/interaction'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import { Interaction } from 'ol/interaction.js'
 
 /** Map methods installed by importing the synchronize interaction. */
 export type SynchronizedMap = _ol_Map_ & {

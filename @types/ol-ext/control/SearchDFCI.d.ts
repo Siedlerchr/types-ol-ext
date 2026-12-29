@@ -1,6 +1,6 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { Options as SearchOptions } from './Search'
-import Search from './Search'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Options as SearchOptions } from './Search.js'
+import Search from './Search.js'
 
 export interface DFCIResult {
   coordinate: Coordinate;

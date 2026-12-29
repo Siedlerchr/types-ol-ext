@@ -1,7 +1,7 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as ScaleLineOptions } from 'ol/control/ScaleLine'
-import ol_control_ScaleLine from 'ol/control/ScaleLine'
-import type { Style } from 'ol/style'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ScaleLineOptions } from 'ol/control/ScaleLine.js'
+import ol_control_ScaleLine from 'ol/control/ScaleLine.js'
+import type { Style } from 'ol/style.js'
 
 export interface Options extends ScaleLineOptions {
   style?: Style;

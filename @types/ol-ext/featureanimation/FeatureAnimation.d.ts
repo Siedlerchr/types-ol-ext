@@ -1,31 +1,31 @@
 import type {
   Style
-} from 'ol/style'
+} from 'ol/style.js'
 import type Feature
-  from 'ol/Feature'
+  from 'ol/Feature.js'
 import type {
   Geometry
-} from 'ol/geom'
+} from 'ol/geom.js'
 import type {
   Extent
-} from 'ol/extent'
+} from 'ol/extent.js'
 import type {
   Coordinate
-} from 'ol/coordinate'
+} from 'ol/coordinate.js'
 import type VectorContext
-  from 'ol/render/VectorContext'
+  from 'ol/render/VectorContext.js'
 import {
   Object as _OL_OBJECT
-} from 'ol'
+} from 'ol/index.js'
 import type {
   Type
-} from 'ol/geom/Geometry'
+} from 'ol/geom/Geometry.js'
 import type {
   FrameState
-} from 'ol/Map'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+} from 'ol/Map.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 /** An animation lifecycle event dispatched with the animated feature. */
 export interface AnimationLifecycleEvent extends BaseEvent {
@@ -147,7 +147,7 @@ export default class FeatureAnimation extends _OL_OBJECT {
   un: _OL_OBJECT['un'] & OnSignature<AnimationLifecycleEvent['type'], AnimationLifecycleEvent, void> & OnSignature<'animating', AnimationFrameEvent, void> & OnSignature<'drawing', AnimationDrawingEvent, void>;
 }
 
-declare module 'ol/layer' {
+declare module 'ol/layer.js' {
   interface Vector<VectorSourceType> {
     /** Animate a feature on this layer. Importing this module installs the method. */
     animateFeature(feature: Feature, animation: FeatureAnimation | FeatureAnimation[], useFilter?: boolean): animationControler;
@@ -156,7 +156,7 @@ declare module 'ol/layer' {
 
 /** Map augmented by this module at runtime. */
 export type AnimatedMap =
-  import('ol/Map').default
+  import('ol/Map.js').default
   & {
   animateFeature(feature: Feature, animation: FeatureAnimation): animationControler;
 }

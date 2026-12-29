@@ -1,6 +1,6 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { Options as OverlayOptions } from 'ol/Overlay'
-import Overlay from 'ol/Overlay'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Options as OverlayOptions } from 'ol/Overlay.js'
+import Overlay from 'ol/Overlay.js'
 
 /**
  * @classdesc

@@ -1,12 +1,12 @@
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import { Overlay } from 'ol'
-import type { Select } from 'ol/interaction'
-import type { Positioning } from 'ol/Overlay'
-import type { Options as PopupOptions } from './Popup'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import { Overlay } from 'ol/index.js'
+import type { Select } from 'ol/interaction.js'
+import type { Positioning } from 'ol/Overlay.js'
+import type { Options as PopupOptions } from './Popup.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 /** Template attributes for popup
  * @typedef {Object} TemplateAttributes

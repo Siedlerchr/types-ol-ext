@@ -1,10 +1,10 @@
-import type { Collection, Map as _ol_Map_ } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type { Coordinate } from 'ol/coordinate'
-import type LayerGroup from 'ol/layer/Group'
-import type { Style } from 'ol/style'
-import type BaseLayer from 'ol/layer/Base'
+import type { Collection, Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type LayerGroup from 'ol/layer/Group.js'
+import type { Style } from 'ol/style.js'
+import type BaseLayer from 'ol/layer/Base.js'
 
 export interface Options extends ControlOptions {
   follow?: boolean;

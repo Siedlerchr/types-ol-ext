@@ -1,8 +1,8 @@
-import VectorLayer from 'ol/layer/Vector'
-import type { Options } from 'ol/layer/Vector'
-import type VectorSource from 'ol/source/Vector'
-import type { Geometry } from 'ol/geom'
-import type Feature from 'ol/Feature'
+import VectorLayer from 'ol/layer/Vector.js'
+import type { Options } from 'ol/layer/Vector.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type { Geometry } from 'ol/geom.js'
+import type Feature from 'ol/Feature.js'
 
 /** Vector-layer options with cluster animation configuration. */
 export interface ClusterOptions extends Options<VectorSource<Feature>> {

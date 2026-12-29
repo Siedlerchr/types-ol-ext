@@ -1,7 +1,7 @@
-import type Feature from 'ol/Feature'
-import Modify from 'ol/interaction/Modify'
+import type Feature from 'ol/Feature.js'
+import Modify from 'ol/interaction/Modify.js'
 
-declare module 'ol/interaction' {
+declare module 'ol/interaction.js' {
   interface Modify {
     /** Get features in the current modify drag segments. */
     getModifiedFeatures(): Feature[];

@@ -1,8 +1,8 @@
-import type { Options as VectorSourceOptions } from 'ol/source/Vector'
-import VectorSource from 'ol/source/Vector'
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import type Polygon from 'ol/geom/Polygon'
+import type { Options as VectorSourceOptions } from 'ol/source/Vector.js'
+import VectorSource from 'ol/source/Vector.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import type Polygon from 'ol/geom/Polygon.js'
 
 export interface Options extends VectorSourceOptions<Feature> {
   source: VectorSource;

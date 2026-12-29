@@ -1,8 +1,8 @@
-import type { Feature } from 'ol'
-import ImageLayer from 'ol/layer/Image'
-import type { Style } from 'ol/style'
-import type VectorSource from 'ol/source/Vector'
-import type ImageSource from 'ol/source/Image'
+import type { Feature } from 'ol/index.js'
+import ImageLayer from 'ol/layer/Image.js'
+import type { Style } from 'ol/style.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type ImageSource from 'ol/source/Image.js'
 
 /** Options for rendering a vector source as extruded features. */
 export interface Options {

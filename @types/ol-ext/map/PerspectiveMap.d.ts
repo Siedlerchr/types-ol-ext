@@ -1,11 +1,11 @@
-import type { MapOptions } from 'ol/Map'
-import Map from 'ol/Map'
-import type { Condition } from 'ol/events/condition'
-import type { Coordinate } from 'ol/coordinate'
-import type { Pixel } from 'ol/pixel'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type { MapOptions } from 'ol/Map.js'
+import Map from 'ol/Map.js'
+import type { Condition } from 'ol/events/condition.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Pixel } from 'ol/pixel.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export interface PerspectiveChangeEvent extends BaseEvent {
   type: 'change:perspective';

@@ -1,15 +1,15 @@
-import type TileLayer from 'ol/layer/Tile'
-import type TileSource from 'ol/source/Tile'
-import type WMTSTileGrid from 'ol/tilegrid/WMTS'
-import type { Extent } from 'ol/extent'
+import type TileLayer from 'ol/layer/Tile.js'
+import type TileSource from 'ol/source/Tile.js'
+import type WMTSTileGrid from 'ol/tilegrid/WMTS.js'
+import type { Extent } from 'ol/extent.js'
 
 export interface WMTSResult {
   layer: { title: string; extent: Extent | undefined; abstract: unknown; maxResolution: number | undefined };
   source: { url: string; layer: string; matrixSet: string; format: string; projection: string; tilePrefix?: boolean; minZoom: number; maxZoom: number; style: string; attributions: string | string[]; crossOrigin: string | null; wrapX: boolean };
   data: { title: string; abstract: unknown; legend?: string[] };
 }
-import WMSCapabilities from './WMSCapabilities'
-import type { Options } from './WMSCapabilities'
+import WMSCapabilities from './WMSCapabilities.js'
+import type { Options } from './WMSCapabilities.js'
 
 /** WMTSCapabilities
  * @constructor

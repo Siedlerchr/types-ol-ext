@@ -1,8 +1,8 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type GeolocationDraw from '../interaction/GeolocationDraw'
-import type { Options as BarOptions } from './Bar'
-import Bar from './Bar'
-import type { GeolocationDrawOptions } from '../interaction/GeolocationDraw'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type GeolocationDraw from '../interaction/GeolocationDraw.js'
+import type { Options as BarOptions } from './Bar.js'
+import Bar from './Bar.js'
+import type { GeolocationDrawOptions } from '../interaction/GeolocationDraw.js'
 
 export interface Options extends BarOptions, Pick<GeolocationDrawOptions, 'source' | 'zoom' | 'minZoom' | 'tolerance' | 'followTrack' | 'minAccuracy'> {
   className?: string;

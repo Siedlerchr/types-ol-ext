@@ -1,8 +1,8 @@
-import type { Options as BaseOptions } from './Base'
-import Base from './Base'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
-import type { SliderEvent } from './Slider'
+import type { Options as BaseOptions } from './Base.js'
+import Base from './Base.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
+import type { SliderEvent } from './Slider.js'
 
 export interface Options extends BaseOptions {
   className?: string;

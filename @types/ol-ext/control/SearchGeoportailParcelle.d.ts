@@ -1,10 +1,10 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { EventsKey } from 'ol/events'
-import type BaseEvent from 'ol/events/Event'
-import type { OnSignature, CombinedOnSignature } from 'ol/Observable'
-import type { SearchOnSignature } from './Search'
-import type { Options as GeoportailOptions, GeoportailResult } from './SearchGeoportail'
-import SearchGeoportail from './SearchGeoportail'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { EventsKey } from 'ol/events.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { OnSignature, CombinedOnSignature } from 'ol/Observable.js'
+import type { SearchOnSignature } from './Search.js'
+import type { Options as GeoportailOptions, GeoportailResult } from './SearchGeoportail.js'
+import SearchGeoportail from './SearchGeoportail.js'
 
 export interface Options extends GeoportailOptions {
   className?: string;

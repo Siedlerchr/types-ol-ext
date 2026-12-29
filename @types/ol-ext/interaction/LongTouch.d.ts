@@ -1,8 +1,8 @@
-import { Interaction } from 'ol/interaction'
-import type Map from 'ol/Map'
-import type { FrameState } from 'ol/Map'
-import type { Pixel } from 'ol/pixel'
-import type { Coordinate } from 'ol/coordinate'
+import { Interaction } from 'ol/interaction.js'
+import type Map from 'ol/Map.js'
+import type { FrameState } from 'ol/Map.js'
+import type { Pixel } from 'ol/pixel.js'
+import type { Coordinate } from 'ol/coordinate.js'
 
 /** Event sent to the callback and dispatched on the map after a long touch. */
 export interface LongTouchEvent {

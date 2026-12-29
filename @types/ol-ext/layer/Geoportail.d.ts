@@ -1,8 +1,8 @@
-import type { Options as TileLayerOptions } from 'ol/layer/BaseTile'
-import type { ProjectionLike } from 'ol/proj'
-import Tile from 'ol/layer/Tile'
-import GeoportailSource from '../source/Geoportail'
-import type { Options as SourceOptions } from '../source/Geoportail'
+import type { Options as TileLayerOptions } from 'ol/layer/BaseTile.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import Tile from 'ol/layer/Tile.js'
+import GeoportailSource from '../source/Geoportail.js'
+import type { Options as SourceOptions } from '../source/Geoportail.js'
 
 /** Layer options for a Geoportail WMTS layer. */
 export interface Options extends TileLayerOptions<GeoportailSource> {

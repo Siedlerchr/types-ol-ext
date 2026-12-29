@@ -1,7 +1,7 @@
-import type { Coordinate } from 'ol/coordinate'
+import type { Coordinate } from 'ol/coordinate.js'
 import type { Feature, FeatureCollection, Point } from 'geojson'
-import type { Options as SearchOptions } from './SearchJSON'
-import SearchJSON from './SearchJSON'
+import type { Options as SearchOptions } from './SearchJSON.js'
+import SearchJSON from './SearchJSON.js'
 
 export interface PhotonProperties {
   housenumber?: string;

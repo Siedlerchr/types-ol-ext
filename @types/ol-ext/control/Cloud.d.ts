@@ -1,7 +1,7 @@
-import type { Color } from 'ol/color'
-import type { Map } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
+import type { Color } from 'ol/color.js'
+import type { Map } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
 
 export interface WindOptions {
   windAngle?: number;

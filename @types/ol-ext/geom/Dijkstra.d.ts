@@ -1,13 +1,13 @@
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import type { Geometry, LineString } from 'ol/geom'
-import type { ObjectEvent } from 'ol/Object'
-import ol_Object from 'ol/Object'
-import type VectorSource from 'ol/source/Vector'
-import type BaseEvent from 'ol/events/Event'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { EventsKey } from 'ol/events'
-import type { Types } from 'ol/ObjectEventType'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import type { Geometry, LineString } from 'ol/geom.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import ol_Object from 'ol/Object.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { EventsKey } from 'ol/events.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 export interface Options {
   source: VectorSource;

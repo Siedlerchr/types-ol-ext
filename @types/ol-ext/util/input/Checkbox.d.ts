@@ -1,8 +1,8 @@
-import type { Options as BaseOptions } from './Base'
-import Base from './Base'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
+import type { Options as BaseOptions } from './Base.js'
+import Base from './Base.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
 
 export interface CheckEvent extends BaseEvent {
   type: 'check';

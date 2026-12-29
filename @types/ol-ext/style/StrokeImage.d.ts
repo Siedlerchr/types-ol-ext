@@ -1,6 +1,6 @@
-import type Map from 'ol/Map'
-import type Icon from 'ol/style/Icon'
-import Style from 'ol/style/Style'
+import type Map from 'ol/Map.js'
+import type Icon from 'ol/style/Icon.js'
+import Style from 'ol/style/Style.js'
 
 export interface Options {
   /** Icon style to apply to the stroke. */

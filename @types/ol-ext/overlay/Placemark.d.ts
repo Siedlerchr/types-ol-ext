@@ -1,5 +1,5 @@
-import Popup from './Popup'
-import type { Options as PopupOptions } from './Popup'
+import Popup from './Popup.js'
+import type { Options as PopupOptions } from './Popup.js'
 
 /** Options for a placemark popup. */
 export interface Options extends PopupOptions {

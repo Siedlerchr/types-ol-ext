@@ -1,12 +1,12 @@
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import type { Type as GeometryType } from 'ol/geom/Geometry'
-import type Geometry from 'ol/geom/Geometry'
-import type { Extent } from 'ol/extent'
-import type Polygon from 'ol/geom/Polygon'
-import type MultiPolygon from 'ol/geom/MultiPolygon'
-import type LineString from 'ol/geom/LineString'
-import type MultiLineString from 'ol/geom/MultiLineString'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import type { Type as GeometryType } from 'ol/geom/Geometry.js'
+import type Geometry from 'ol/geom/Geometry.js'
+import type { Extent } from 'ol/extent.js'
+import type Polygon from 'ol/geom/Polygon.js'
+import type MultiPolygon from 'ol/geom/MultiPolygon.js'
+import type LineString from 'ol/geom/LineString.js'
+import type MultiLineString from 'ol/geom/MultiLineString.js'
 
 /** Create a geometry given a type and coordinates
  * @param {ol.geom.GeometryType} type the geometry type
@@ -87,21 +87,21 @@ export { ol_extent_intersection as extentIntersection }
 /** Add points along a segment, optionally excluding the starting point. */
 export function ol_coordinate_sampleAt(first: Coordinate, second: Coordinate, distance: number, start?: boolean): Coordinate[];
 
-declare module 'ol/geom/LineString' {
+declare module 'ol/geom/LineString.js' {
   export default interface LineString {
     /** Sample a line at a distance. */
     sampleAt(distance: number): LineString;
   }
 }
 
-declare module 'ol/geom/MultiLineString' {
+declare module 'ol/geom/MultiLineString.js' {
   export default interface MultiLineString {
     /** Sample a multiline at a distance. */
     sampleAt(distance: number): MultiLineString;
   }
 }
 
-declare module 'ol/geom/Circle' {
+declare module 'ol/geom/Circle.js' {
   export default interface Circle {
     /** Intersect a geometry using a circle
      * @param {Geometry} geom
@@ -112,7 +112,7 @@ declare module 'ol/geom/Circle' {
   }
 }
 
-declare module 'ol/geom/Polygon' {
+declare module 'ol/geom/Polygon.js' {
   export default interface Polygon {
     /** Sample a Polygon at a distance
      * @param {number} d
@@ -121,7 +121,7 @@ declare module 'ol/geom/Polygon' {
     sampleAt(d: number): Polygon;
   }
 }
-declare module 'ol/geom/MultiPolygon' {
+declare module 'ol/geom/MultiPolygon.js' {
   export default interface MultiPolygon {
     /** Sample a Polygon at a distance
      * @param {number} d

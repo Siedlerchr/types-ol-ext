@@ -1,6 +1,6 @@
-import type { Stroke, Fill } from 'ol/style'
-import { RegularShape } from 'ol/style'
-import type { Pixel } from 'ol/pixel'
+import type { Stroke, Fill } from 'ol/style.js'
+import { RegularShape } from 'ol/style.js'
+import type { Pixel } from 'ol/pixel.js'
 
 export interface Options {
   kind?: 'default' | 'square' | 'circle' | 'anchored' | 'folio';

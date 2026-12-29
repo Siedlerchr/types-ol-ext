@@ -1,6 +1,6 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { Extent } from 'ol/extent'
-import Base, { Options as BaseOptions } from './Base'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Extent } from 'ol/extent.js'
+import Base, { Options as BaseOptions } from './Base.js'
 
 export interface Options extends BaseOptions {
   coords?: Coordinate[];

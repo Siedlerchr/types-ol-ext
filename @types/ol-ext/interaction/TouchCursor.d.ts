@@ -1,13 +1,13 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { InteractionOptions } from 'ol/interaction/Interaction'
-import type { Map as _ol_Map_, Overlay } from 'ol'
-import type { Pixel } from 'ol/pixel'
-import type { FrameState } from 'ol/Map'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature, CombinedOnSignature } from 'ol/Observable'
-import type { DragEvent, DragOverlayOnSignature } from './DragOverlay'
-import DragOverlay from './DragOverlay'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { InteractionOptions } from 'ol/interaction/Interaction.js'
+import type { Map as _ol_Map_, Overlay } from 'ol/index.js'
+import type { Pixel } from 'ol/pixel.js'
+import type { FrameState } from 'ol/Map.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature, CombinedOnSignature } from 'ol/Observable.js'
+import type { DragEvent, DragOverlayOnSignature } from './DragOverlay.js'
+import DragOverlay from './DragOverlay.js'
 
 export interface CursorEvent extends BaseEvent {
   type: 'click' | 'dragstart' | 'dragging' | 'dragend';

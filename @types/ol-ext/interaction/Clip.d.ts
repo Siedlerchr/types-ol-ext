@@ -1,8 +1,8 @@
-import type BaseLayer from 'ol/layer/Base'
-import { Pointer } from 'ol/interaction'
-import type Map from 'ol/Map'
-import type { Pixel } from 'ol/pixel'
-import type { Coordinate } from 'ol/coordinate'
+import type BaseLayer from 'ol/layer/Base.js'
+import { Pointer } from 'ol/interaction.js'
+import type Map from 'ol/Map.js'
+import type { Pixel } from 'ol/pixel.js'
+import type { Coordinate } from 'ol/coordinate.js'
 
 export interface Options {
   radius?: number;

@@ -1,5 +1,5 @@
-import Mask from './Mask'
-import type { Options as MaskOptions } from './Mask'
+import Mask from './Mask.js'
+import type { Options as MaskOptions } from './Mask.js'
 
 export interface Options extends MaskOptions {}
 

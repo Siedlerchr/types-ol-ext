@@ -1,13 +1,13 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Interaction } from 'ol/interaction'
-import type { Options as ButtonOptions } from './Button'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
-import type Bar from './Bar'
-import Button from './Button'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Interaction } from 'ol/interaction.js'
+import type { Options as ButtonOptions } from './Button.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type Bar from './Bar.js'
+import Button from './Button.js'
 
 export interface Options extends ButtonOptions {
   className?: string;

@@ -1,5 +1,5 @@
-import Base from './Base'
-import type { Options as BaseOptions } from './Base'
+import Base from './Base.js'
+import type { Options as BaseOptions } from './Base.js'
 
 /** @typedef {Object} FilterTextureOptions
  *  @property {Image | undefined} img Image object for the texture

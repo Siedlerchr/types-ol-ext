@@ -1,10 +1,10 @@
-import type ol_format_GeoJSON from 'ol/format/GeoJSON'
-import type { ProjectionLike } from 'ol/proj'
-import type { Coordinate } from 'ol/coordinate'
-import type { Feature } from 'ol'
-import type FeatureFormat from 'ol/format/Feature'
-import type { WriteOptions } from 'ol/format/Feature'
-import type { Geometry } from 'ol/geom'
+import type ol_format_GeoJSON from 'ol/format/GeoJSON.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Feature } from 'ol/index.js'
+import type FeatureFormat from 'ol/format/Feature.js'
+import type { WriteOptions } from 'ol/format/Feature.js'
+import type { Geometry } from 'ol/geom.js'
 
 export declare type GeoJSONWithoutWriteGeometryObject = new (entries?: ReadonlyArray<ol_format_GeoJSON> | null)
   => FeatureFormat<Feature> & Omit<ol_format_GeoJSON<Feature>, 'writeGeometryObject' | 'writeFeatureObject' | 'writeFeaturesObject'>;

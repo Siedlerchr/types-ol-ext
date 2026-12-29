@@ -1,5 +1,5 @@
-import type { Options as RasterSourceOptions } from 'ol/source/Raster'
-import RasterSource from 'ol/source/Raster'
+import type { Options as RasterSourceOptions } from 'ol/source/Raster.js'
+import RasterSource from 'ol/source/Raster.js'
 
 export interface Options extends RasterSourceOptions {
   radius?: number;

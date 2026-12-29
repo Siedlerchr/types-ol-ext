@@ -1,6 +1,6 @@
-import type { Stroke, Fill } from 'ol/style'
-import { Style } from 'ol/style'
-import type { Options as StyleOptions } from 'ol/style/Style'
+import type { Stroke, Fill } from 'ol/style.js'
+import { Style } from 'ol/style.js'
+import type { Options as StyleOptions } from 'ol/style/Style.js'
 
 export interface Options {
   stroke?: Stroke;

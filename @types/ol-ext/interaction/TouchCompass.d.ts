@@ -1,5 +1,5 @@
-import type { Map as _ol_Map_, MapBrowserEvent } from 'ol'
-import { Pointer } from 'ol/interaction'
+import type { Map as _ol_Map_, MapBrowserEvent } from 'ol/index.js'
+import { Pointer } from 'ol/interaction.js'
 
 export interface Delta {
   dpixel: number[];

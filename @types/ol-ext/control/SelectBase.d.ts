@@ -1,13 +1,13 @@
-import type Collection from 'ol/Collection'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type Feature from 'ol/Feature'
-import type { Vector as VectorSource } from 'ol/source'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
+import type Collection from 'ol/Collection.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type Feature from 'ol/Feature.js'
+import type { Vector as VectorSource } from 'ol/source.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 export interface SelectBaseEvent extends BaseEvent { type: 'select'; features: Feature[] }
 export type SelectBaseOnSignature<Return> = OnSignature<EventTypes, BaseEvent, Return> &

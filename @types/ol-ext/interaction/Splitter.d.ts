@@ -1,13 +1,13 @@
-import type Collection from 'ol/Collection'
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import type VectorSource from 'ol/source/Vector'
-import { Interaction } from 'ol/interaction'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { ObjectEvent } from 'ol/Object'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { Types } from 'ol/ObjectEventType'
+import type Collection from 'ol/Collection.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import type VectorSource from 'ol/source/Vector.js'
+import { Interaction } from 'ol/interaction.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 type SplitterOnSignature<Return> = OnSignature<EventTypes, Event, Return> &
   OnSignature<Types | 'change' | 'change:active' | 'error' | 'propertychange', ObjectEvent, Return> &

@@ -1,13 +1,13 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type Collection from 'ol/Collection'
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import type { Style } from 'ol/style'
-import type { Draw } from 'ol/interaction'
-import { Interaction } from 'ol/interaction'
-import type VectorImageLayer from 'ol/layer/VectorImage'
-import type VectorLayer from 'ol/layer/Vector'
-import type ModifyFeature from './ModifyFeature'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type Collection from 'ol/Collection.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import type { Style } from 'ol/style.js'
+import type { Draw } from 'ol/interaction.js'
+import { Interaction } from 'ol/interaction.js'
+import type VectorImageLayer from 'ol/layer/VectorImage.js'
+import type VectorLayer from 'ol/layer/Vector.js'
+import type ModifyFeature from './ModifyFeature.js'
 
 export interface Options {
   pixelTolerance?: number;

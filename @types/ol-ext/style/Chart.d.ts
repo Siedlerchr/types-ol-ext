@@ -1,6 +1,6 @@
-import type { Color } from 'ol/color'
-import type { Stroke } from 'ol/style'
-import { RegularShape } from 'ol/style'
+import type { Color } from 'ol/color.js'
+import type { Stroke } from 'ol/style.js'
+import { RegularShape } from 'ol/style.js'
 
 export default Chart
 export type chartType = 'pie' | 'pie3d' | 'donut' | 'bar';

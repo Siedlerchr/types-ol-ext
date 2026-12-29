@@ -1,6 +1,6 @@
-import type { Options as ControlOptions } from 'ol/control/Control'
-import Control from 'ol/control/Control'
-import type { Layer } from 'ol/layer'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import Control from 'ol/control/Control.js'
+import type { Layer } from 'ol/layer.js'
 
 export interface Options extends ControlOptions {
   className?: string;

@@ -1,8 +1,8 @@
-import BaseObject, { ObjectEvent } from 'ol/Object'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { Types } from 'ol/ObjectEventType'
+import BaseObject, { ObjectEvent } from 'ol/Object.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 export interface Options {
   /** Base64-encoded username and password for basic authorization. */

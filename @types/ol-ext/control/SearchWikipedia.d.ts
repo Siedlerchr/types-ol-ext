@@ -1,5 +1,5 @@
-import type { Options as SearchJSONOptions } from './SearchJSON'
-import SearchJSON from './SearchJSON'
+import type { Options as SearchJSONOptions } from './SearchJSON.js'
+import SearchJSON from './SearchJSON.js'
 
 export interface WikipediaResult {
   title: string;

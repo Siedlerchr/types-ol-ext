@@ -1,8 +1,8 @@
-import type { Map } from 'ol'
-import type { Fill, Stroke, Style } from 'ol/style'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import type { ProjectionLike } from 'ol/proj'
-import CanvasBase from './CanvasBase'
+import type { Map } from 'ol/index.js'
+import type { Fill, Stroke, Style } from 'ol/style.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import CanvasBase from './CanvasBase.js'
 
 export interface Options extends ControlOptions {
   projection?: ProjectionLike;

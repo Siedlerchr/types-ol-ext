@@ -1,13 +1,13 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type { Layer } from 'ol/layer'
-import type { Extent } from 'ol/extent'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { OnSignature } from 'ol/Observable'
-import type { Size } from 'ol/size'
-import type { Pixel } from 'ol/pixel'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type { Layer } from 'ol/layer.js'
+import type { Extent } from 'ol/extent.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { OnSignature } from 'ol/Observable.js'
+import type { Size } from 'ol/size.js'
+import type { Pixel } from 'ol/pixel.js'
 
 export interface Options extends ControlOptions {
   layers?: Layer | Layer[];

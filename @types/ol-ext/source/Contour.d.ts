@@ -1,6 +1,6 @@
-import type Feature from 'ol/Feature'
-import type MultiPolygon from 'ol/geom/MultiPolygon'
-import VectorSource, { Options as VectorSourceOptions } from 'ol/source/Vector'
+import type Feature from 'ol/Feature.js'
+import type MultiPolygon from 'ol/geom/MultiPolygon.js'
+import VectorSource, { Options as VectorSourceOptions } from 'ol/source/Vector.js'
 
 export interface GridData {
   /** Longitude/easting matrix. */

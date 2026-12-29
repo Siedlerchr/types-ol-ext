@@ -1,7 +1,7 @@
-import type Feature from 'ol/Feature'
-import ol_Object from 'ol/Object'
-import type LineString from 'ol/geom/LineString'
-import type { Type } from 'ol/geom/Geometry'
+import type Feature from 'ol/Feature.js'
+import ol_Object from 'ol/Object.js'
+import type LineString from 'ol/geom/LineString.js'
+import type { Type } from 'ol/geom/Geometry.js'
 
 export interface Options {
     [key: string]: any;

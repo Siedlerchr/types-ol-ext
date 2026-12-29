@@ -1,13 +1,13 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Extent } from 'ol/extent'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
-import type { Size } from 'ol/size'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Extent } from 'ol/extent.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type { Size } from 'ol/size.js'
 
 export interface SwipeMapMovingEvent extends BaseEvent {
   type: 'moving';

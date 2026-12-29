@@ -1,26 +1,26 @@
 import type {
   Map as _ol_Map_
-} from 'ol'
+} from 'ol/index.js'
 import {
   Interaction
-} from 'ol/interaction'
+} from 'ol/interaction.js'
 import type BaseEvent
-  from 'ol/events/Event'
+  from 'ol/events/Event.js'
 import type {
   Layer
-} from 'ol/layer'
+} from 'ol/layer.js'
 import type Feature
-  from 'ol/Feature'
+  from 'ol/Feature.js'
 import type Geometry
-  from 'ol/geom/Geometry'
+  from 'ol/geom/Geometry.js'
 import type VectorSource
-  from 'ol/source/Vector'
+  from 'ol/source/Vector.js'
 import type {
   EventsKey
-} from 'ol/events'
+} from 'ol/events.js'
 import type {
   OnSignature
-} from 'ol/Observable'
+} from 'ol/Observable.js'
 
 export type UndoRedoEventType =
   'undo'

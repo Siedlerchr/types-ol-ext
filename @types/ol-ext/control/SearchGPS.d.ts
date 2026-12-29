@@ -1,7 +1,7 @@
-import type { Options as SearchOptions } from './Search'
-import Search from './Search'
-import type { Coordinate } from 'ol/coordinate'
-import type Geolocation from 'ol/Geolocation'
+import type { Options as SearchOptions } from './Search.js'
+import Search from './Search.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Geolocation from 'ol/Geolocation.js'
 
 /** A coordinate search result, in longitude/latitude and the map projection. */
 export interface GPSResult {

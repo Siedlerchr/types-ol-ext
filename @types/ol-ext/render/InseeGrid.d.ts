@@ -1,8 +1,8 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { ProjectionLike } from 'ol/proj'
-import type { Extent } from 'ol/extent'
-import type Polygon from 'ol/geom/Polygon'
-import BaseObject from 'ol/Object'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import type { Extent } from 'ol/extent.js'
+import type Polygon from 'ol/geom/Polygon.js'
+import BaseObject from 'ol/Object.js'
 
 export interface Options {
   size?: number;

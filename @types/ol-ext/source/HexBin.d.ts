@@ -1,10 +1,10 @@
-import type { Coordinate } from 'ol/coordinate'
-import type Feature from 'ol/Feature'
-import type { Polygon } from 'ol/geom'
-import type { Options as VectorSourceOptions } from 'ol/source/Vector'
-import type VectorSource from 'ol/source/Vector'
-import type { HexagonLayout } from '../render/HexGrid'
-import BinBase from './BinBase'
+import type { Coordinate } from 'ol/coordinate.js'
+import type Feature from 'ol/Feature.js'
+import type { Polygon } from 'ol/geom.js'
+import type { Options as VectorSourceOptions } from 'ol/source/Vector.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type { HexagonLayout } from '../render/HexGrid.js'
+import BinBase from './BinBase.js'
 
 export interface Options extends VectorSourceOptions<Feature> {
   source: VectorSource;

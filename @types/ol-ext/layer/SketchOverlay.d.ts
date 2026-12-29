@@ -1,9 +1,9 @@
-import VectorLayer from 'ol/layer/Vector'
-import type VectorSource from 'ol/source/Vector'
-import type { Geometry, LineString, Polygon } from 'ol/geom'
-import type { Coordinate } from 'ol/coordinate'
-import type { Feature } from 'ol'
-import type { Style } from 'ol/style'
+import VectorLayer from 'ol/layer/Vector.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type { Geometry, LineString, Polygon } from 'ol/geom.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Feature } from 'ol/index.js'
+import type { Style } from 'ol/style.js'
 
 export interface Options {
   type?: string;

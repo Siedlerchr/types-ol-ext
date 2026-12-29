@@ -1,9 +1,9 @@
-import type { Coordinate } from 'ol/coordinate'
-import type { Extent } from 'ol/extent'
-import type { Size } from 'ol/size'
-import type { AttributionLike } from 'ol/source/Source'
-import type { ProjectionLike } from 'ol/proj'
-import { ImageCanvas } from 'ol/source'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Extent } from 'ol/extent.js'
+import type { Size } from 'ol/size.js'
+import type { AttributionLike } from 'ol/source/Source.js'
+import type { ProjectionLike } from 'ol/proj.js'
+import { ImageCanvas } from 'ol/source.js'
 
 export interface Options {
   url?: string;

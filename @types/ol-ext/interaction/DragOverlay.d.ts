@@ -1,13 +1,13 @@
-import type { Overlay } from 'ol'
-import { Pointer } from 'ol/interaction'
-import type BaseEvent from 'ol/events/Event'
-import type { FrameState } from 'ol/Map'
-import type { Coordinate } from 'ol/coordinate'
-import type { EventsKey } from 'ol/events'
-import type { ObjectEvent } from 'ol/Object'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { Types } from 'ol/ObjectEventType'
-import type { Size } from 'ol/size'
+import type { Overlay } from 'ol/index.js'
+import { Pointer } from 'ol/interaction.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { FrameState } from 'ol/Map.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { EventsKey } from 'ol/events.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type { Size } from 'ol/size.js'
 
 export type DragOverlayOnSignature<Return, DraggedEvent extends BaseEvent = DragEvent> = OnSignature<EventTypes, Event, Return> &
   OnSignature<Types | 'change' | 'change:active' | 'error' | 'propertychange', ObjectEvent, Return> &

@@ -1,7 +1,7 @@
-import type { Options as SearchJsonOptions } from './SearchJSON'
-import SearchJSON from './SearchJSON'
-import type { Coordinate } from 'ol/coordinate'
-import type { Extent } from 'ol/extent'
+import type { Options as SearchJsonOptions } from './SearchJSON.js'
+import SearchJSON from './SearchJSON.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Extent } from 'ol/extent.js'
 
 export type AddressType = 'StreetAddress' | 'PositionOfInterest' | 'CadastralParcel' | 'Commune'
 

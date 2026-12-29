@@ -1,11 +1,11 @@
-import type { Geometry } from 'ol/geom'
-import type { Vector } from 'ol/layer'
-import type VectorSource from 'ol/source/Vector'
-import type { Style } from 'ol/style'
-import type Feature from 'ol/Feature'
-import BaseObject from 'ol/Object'
+import type { Geometry } from 'ol/geom.js'
+import type { Vector } from 'ol/layer.js'
+import type VectorSource from 'ol/source/Vector.js'
+import type { Style } from 'ol/style.js'
+import type Feature from 'ol/Feature.js'
+import BaseObject from 'ol/Object.js'
 
-declare module 'ol/layer' {
+declare module 'ol/layer.js' {
   interface Vector<VectorSourceType> {
     /** Attach a 3D renderer to this vector layer. */
     setRender3D(renderer: Render3D): void;

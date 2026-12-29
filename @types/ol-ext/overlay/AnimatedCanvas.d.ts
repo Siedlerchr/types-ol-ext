@@ -1,7 +1,7 @@
-import type { Map as _ol_Map_ } from 'ol'
-import { Overlay } from 'ol'
-import type { Pixel } from 'ol/pixel'
-import type Base from '../particule/Base'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import { Overlay } from 'ol/index.js'
+import type { Pixel } from 'ol/pixel.js'
+import type Base from '../particule/Base.js'
 
 export interface Options {
   className?: string;

@@ -1,5 +1,5 @@
-import type MultiLineString from 'ol/geom/MultiLineString'
-import type { Geometry } from 'ol/geom'
+import type MultiLineString from 'ol/geom/MultiLineString.js'
+import type { Geometry } from 'ol/geom.js'
 
 export interface Options {
   /** interval beetween lines */
@@ -8,7 +8,7 @@ export interface Options {
   angle?: number;
 }
 
-declare module 'ol/geom/MultiPolygon' {
+declare module 'ol/geom/MultiPolygon.js' {
   export default interface MultiPolygon {
     /**
      * Calculate a MultiPolyline to fill a Polygon with a scribble effect that appears hand-made
@@ -21,7 +21,7 @@ declare module 'ol/geom/MultiPolygon' {
   }
 }
 
-declare module 'ol/geom/Polygon' {
+declare module 'ol/geom/Polygon.js' {
   export default interface Polygon {
     /**
      * Calculate a MultiPolyline to fill a Polygon with a scribble effect that appears hand-made

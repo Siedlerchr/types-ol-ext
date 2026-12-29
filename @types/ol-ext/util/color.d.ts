@@ -1,4 +1,4 @@
-import type { Color } from 'ol/color'
+import type { Color } from 'ol/color.js'
 
 /** Convert an RGB color to HSL, preserving an optional alpha component. */
 export function toHSL(rgb: Color | string, round?: number): number[];

@@ -1,5 +1,5 @@
-import ol_View from 'ol/View'
-import type { Coordinate } from 'ol/coordinate'
+import ol_View from 'ol/View.js'
+import type { Coordinate } from 'ol/coordinate.js'
 
 /**
  * Destination
@@ -58,7 +58,7 @@ export interface Options {
   step?: (index: number, destinations: TourDestination[]) => void;
 }
 
-declare module 'ol/View' {
+declare module 'ol/View.js' {
   export default interface View {
     /** Animate the view to a destination. */
     flyTo(options?: viewTourDestinations, done?: (completed: boolean) => void): void;

@@ -1,8 +1,8 @@
-import type { Map as _ol_Map_ } from 'ol'
-import { Overlay } from 'ol'
-import type { Positioning } from 'ol/Overlay'
-import type { MapOptions } from 'ol/Map'
-import type { ProjectionLike } from 'ol/proj'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import { Overlay } from 'ol/index.js'
+import type { Positioning } from 'ol/Overlay.js'
+import type { MapOptions } from 'ol/Map.js'
+import type { ProjectionLike } from 'ol/proj.js'
 
 /** Options for the magnifier map and overlay. */
 export interface Options {

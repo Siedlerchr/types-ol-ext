@@ -1,5 +1,5 @@
-import type { condition, Options as SelectOptions } from './SelectBase'
-import SelectBase from './SelectBase'
+import type { condition, Options as SelectOptions } from './SelectBase.js'
+import SelectBase from './SelectBase.js'
 
 export interface Options extends SelectOptions {
   selectLabel?: string;

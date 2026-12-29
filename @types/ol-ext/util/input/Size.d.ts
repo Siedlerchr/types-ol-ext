@@ -1,10 +1,10 @@
-import type { EventsKey } from 'ol/events'
-import type { ListEvent } from './List'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { Options as ListOptions } from './List'
-import List from './List'
+import type { EventsKey } from 'ol/events.js'
+import type { ListEvent } from './List.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { Options as ListOptions } from './List.js'
+import List from './List.js'
 
 type SizeOnSignature<Return> = OnSignature<EventTypes, Event, Return> &
   OnSignature<Types | 'change' | 'error' | 'propertychange', ObjectEvent, Return> &

@@ -1,6 +1,6 @@
-import type Layer from 'ol/layer/Base'
-import type { Options } from './LayerSwitcher'
-import LayerSwitcher from './LayerSwitcher'
+import type Layer from 'ol/layer/Base.js'
+import type { Options } from './LayerSwitcher.js'
+import LayerSwitcher from './LayerSwitcher.js'
 
 /**
  * OpenLayers Layer Switcher Contr

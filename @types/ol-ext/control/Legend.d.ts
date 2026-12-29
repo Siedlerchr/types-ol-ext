@@ -1,10 +1,10 @@
-import type ol_legend_Legend from '../legend/Legend'
-import type { LegendSelectEvent, LegendItemsEvent } from '../legend/Legend'
-import type BaseEvent from 'ol/events/Event'
-import type { EventsKey } from 'ol/events'
-import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable'
-import type { ObjectEvent } from 'ol/Object'
-import type { Types } from 'ol/ObjectEventType'
+import type ol_legend_Legend from '../legend/Legend.js'
+import type { LegendSelectEvent, LegendItemsEvent } from '../legend/Legend.js'
+import type BaseEvent from 'ol/events/Event.js'
+import type { EventsKey } from 'ol/events.js'
+import type { CombinedOnSignature, EventTypes, OnSignature } from 'ol/Observable.js'
+import type { ObjectEvent } from 'ol/Object.js'
+import type { Types } from 'ol/ObjectEventType.js'
 
 export interface LegendCollapseEvent extends BaseEvent { type: 'change:collapse'; collapsed: boolean }
 export type LegendControlOnSignature<Return> = OnSignature<EventTypes, BaseEvent, Return> &
@@ -12,8 +12,8 @@ export type LegendControlOnSignature<Return> = OnSignature<EventTypes, BaseEvent
   OnSignature<'select', LegendSelectEvent, Return> & OnSignature<'items', LegendItemsEvent, Return> &
   OnSignature<'change:collapse', LegendCollapseEvent, Return> &
   CombinedOnSignature<EventTypes | Types | 'change' | 'error' | 'propertychange' | 'select' | 'items' | 'change:collapse', Return>
-import type { Options as CanvasOptions } from './CanvasBase'
-import CanvasBase from './CanvasBase'
+import type { Options as CanvasOptions } from './CanvasBase.js'
+import CanvasBase from './CanvasBase.js'
 
 export interface Options extends CanvasOptions {
   className?: string;

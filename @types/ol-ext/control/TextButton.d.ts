@@ -1,5 +1,5 @@
-import type { Options as ButtonOptions } from './Button'
-import Button from './Button'
+import type { Options as ButtonOptions } from './Button.js'
+import Button from './Button.js'
 
 export interface Options extends ButtonOptions {
   className?: string;

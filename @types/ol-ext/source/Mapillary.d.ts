@@ -1,6 +1,6 @@
-import type Feature from 'ol/Feature'
-import { Vector as VectorSource } from 'ol/source'
-import type { Options as VectorSourceOptions } from 'ol/source/Vector'
+import type Feature from 'ol/Feature.js'
+import { Vector as VectorSource } from 'ol/source.js'
+import type { Options as VectorSourceOptions } from 'ol/source/Vector.js'
 
 export interface Options extends Omit<VectorSourceOptions<Feature>, 'loader'> {
   maxResolution?: number;

@@ -1,7 +1,7 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Vector as VectorSource } from 'ol/source'
-import type { Options as SelectOptions } from './SelectBase'
-import SelectBase from './SelectBase'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Vector as VectorSource } from 'ol/source.js'
+import type { Options as SelectOptions } from './SelectBase.js'
+import SelectBase from './SelectBase.js'
 
 export interface Options extends SelectOptions {
   className?: string;

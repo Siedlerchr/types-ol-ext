@@ -1,11 +1,11 @@
-import type { Map as _ol_Map_ } from 'ol'
+import type { Map as _ol_Map_ } from 'ol/index.js'
 
-import type { Pixel } from 'ol/pixel'
-import type { Coordinate } from 'ol/coordinate'
-import type { Style } from 'ol/style'
-import type { Positioning } from 'ol/Overlay'
-import type { Options as PopupOptions } from './Popup'
-import Popup from './Popup'
+import type { Pixel } from 'ol/pixel.js'
+import type { Coordinate } from 'ol/coordinate.js'
+import type { Style } from 'ol/style.js'
+import type { Positioning } from 'ol/Overlay.js'
+import type { Options as PopupOptions } from './Popup.js'
+import Popup from './Popup.js'
 
 /** Options for a popup fixed to the map or viewport. */
 export interface Options extends PopupOptions {

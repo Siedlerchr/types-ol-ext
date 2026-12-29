@@ -1,7 +1,7 @@
-import type { Map as _ol_Map_ } from 'ol'
-import type { Options as ControlOptions } from 'ol/control/Control'
-import ol_control_Control from 'ol/control/Control'
-import type { Style, Stroke, Fill } from 'ol/style'
+import type { Map as _ol_Map_ } from 'ol/index.js'
+import type { Options as ControlOptions } from 'ol/control/Control.js'
+import ol_control_Control from 'ol/control/Control.js'
+import type { Style, Stroke, Fill } from 'ol/style.js'
 
 export interface Options extends ControlOptions {
   style?: Style;
